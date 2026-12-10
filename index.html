@@ -4,6 +4,24 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#edf1f7" />
+<script>
+/* Chọn giao diện sáng/tối trước khi trang hiển thị: ưu tiên lựa chọn học sinh
+   đã bấm nút (lưu trong cùng bản lưu tiến độ), chưa chọn thì theo hệ thống. */
+(function(){
+ var t=null;
+ try{
+  var raw=window.localStorage.getItem("on-tap-ktck1-tin-hoc-10:v1");
+  if(raw){var saved=JSON.parse(raw);
+   if(saved&&(saved.theme==="light"||saved.theme==="dark"))t=saved.theme;}
+ }catch(e){}
+ if(!t)t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";
+ document.documentElement.setAttribute("data-theme",t);
+ document.documentElement.style.colorScheme=t;
+ var m=document.querySelector('meta[name="theme-color"]');
+ if(m)m.setAttribute("content",t==="dark"?"#0d1521":"#edf1f7");
+})();
+</script>
 <link rel="icon" href="data:," />
 <title>Ôn tập KTCK1 Tin học 10</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,21 +34,28 @@
   --teal:#0e7c86; --amber:#c26a00; --violet:#6346b8;
   --good:#177245; --goodbg:#e3f4ea; --bad:#b3261e; --badbg:#fbe9e7;
   --gold:#e8a100; --shadow:0 10px 28px rgba(30,58,95,.13);
+  --on-acc:#ffffff; --on-solid:#ffffff; --streak:#d84f35; color-scheme:light;
   --bottom-padding:0px;
 }
-@media (prefers-color-scheme:dark){
-  :root{ --navy:#7fb0e8; --navy2:#a9cbf2; --bg:#0d1521; --card:#16233a; --card2:#1b2c49;
+:root[data-theme="dark"]{ --navy:#7fb0e8; --navy2:#a9cbf2; --bg:#0d1521; --card:#16233a; --card2:#1b2c49;
     --ink:#e8eef8; --muted:#9db0c9; --line:#2a3d5e;
     --teal:#3ec6d4; --amber:#f0a04b; --violet:#b39df2;
     --good:#5fd598; --goodbg:#123626; --bad:#ff9a93; --badbg:#42201d;
-    --shadow:0 10px 28px rgba(0,0,0,.45); }
-}
+    --shadow:0 10px 28px rgba(0,0,0,.45);
+    --on-acc:#0d1521; --on-solid:#0d1521; --streak:#ff8a70; color-scheme:dark; }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);
   font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
   padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
 button{font-family:inherit;cursor:pointer;min-height:40px}
+body,.topbar,.card,.session,.kcard,.qcard,.act,.pill,.iconbtn,.opt,.mitem,.orditem,
+.savebox,.resumebox,details.overview,.blank,.chip,.tfbtns button{
+  transition:background-color .25s ease,border-color .25s ease,color .25s ease}
+@media(prefers-reduced-motion:reduce){
+  body,.topbar,.card,.session,.kcard,.qcard,.act,.pill,.iconbtn,.opt,.mitem,.orditem,
+  .savebox,.resumebox,details.overview,.blank,.chip,.tfbtns button{transition:none}}
+.brand-short{display:none}
 .wrap{max-width:1060px;margin:0 auto;padding:18px 16px 64px}
 /* ---------- top bar ---------- */
 .topbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);
@@ -42,7 +67,7 @@ button{font-family:inherit;cursor:pointer;min-height:40px}
 .pill{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);
   border-radius:999px;padding:7px 12px;font-weight:700;font-size:13.5px;min-height:36px;white-space:nowrap}
 .pill svg{width:16px;height:16px}
-.pill.xp{color:var(--amber)} .pill.streak{color:#d84f35}
+.pill.xp{color:var(--amber)} .pill.streak{color:var(--streak)}
 .iconbtn{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);
   display:inline-flex;align-items:center;justify-content:center;color:var(--navy)}
 .iconbtn svg{width:20px;height:20px}
@@ -70,14 +95,14 @@ p.secsub{color:var(--muted);margin:0 0 16px;font-size:14.5px;line-height:1.55}
   box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
 .session::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--acc)}
 .session .tag{display:inline-flex;align-self:flex-start;align-items:center;gap:6px;font-size:12px;font-weight:800;
-  color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px}
+  color:var(--on-acc);background:var(--acc);border-radius:999px;padding:4px 10px}
 .session h3{margin:0;font-size:18.5px;line-height:1.35;color:var(--navy)}
 .session .meta{color:var(--muted);font-size:13.5px;line-height:1.6}
 .session .meta b{color:var(--ink)}
 .steps{margin:2px 0 0;padding:0;list-style:none;display:grid;gap:7px;font-size:13.5px;color:var(--muted)}
 .steps li{display:flex;gap:8px;align-items:flex-start;line-height:1.45}
 .steps .dot{flex:none;width:19px;height:19px;border-radius:50%;border:2px solid var(--line);
-  display:inline-flex;align-items:center;justify-content:center;margin-top:1px;color:#fff;font-size:11px}
+  display:inline-flex;align-items:center;justify-content:center;margin-top:1px;color:var(--on-solid);font-size:11px}
 .steps li.done{color:var(--ink)} .steps li.done .dot{background:var(--good);border-color:var(--good)}
 .prog{height:9px;background:var(--card2);border:1px solid var(--line);border-radius:99px;overflow:hidden}
 .prog>i{display:block;height:100%;width:0;background:var(--acc);transition:width .6s}
@@ -86,7 +111,7 @@ p.secsub{color:var(--muted);margin:0 0 16px;font-size:14.5px;line-height:1.55}
   transition:transform .12s,filter .12s}
 .btn:hover{filter:brightness(1.14)} .btn:active{transform:scale(.98)}
 .btn svg{width:18px;height:18px}
-.btn.acc{background:var(--acc,#1e3a5f)}
+.btn.acc{background:var(--acc,#1e3a5f);color:var(--on-acc)}
 .btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--navy)}
 .btn:disabled{opacity:.45;cursor:not-allowed}
 .session .btn{margin-top:auto}
@@ -109,7 +134,7 @@ details.overview summary{padding:16px 18px;font-weight:800;color:var(--navy);cur
 .backbtn{background:none;border:none;color:var(--navy);font-weight:800;font-size:15px;
   display:inline-flex;align-items:center;gap:6px;padding:8px 4px;min-height:40px}
 .backbtn svg{width:18px;height:18px}
-.shead{border-radius:20px;padding:22px;color:#fff;background:var(--acc);box-shadow:var(--shadow)}
+.shead{border-radius:20px;padding:22px;color:var(--on-acc);background:var(--acc);box-shadow:var(--shadow)}
 .shead h2{margin:4px 0 6px;font-size:clamp(21px,4vw,29px);font-weight:900;line-height:1.25}
 .shead p{margin:0;opacity:.94;font-size:14.5px;line-height:1.6;max-width:680px}
 .shead .tag{display:inline-block;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.4);
@@ -134,7 +159,7 @@ details.overview summary{padding:16px 18px;font-weight:800;color:var(--navy);cur
 .act p{margin:0;color:var(--muted);font-size:13.3px;line-height:1.5}
 .act .st{margin-left:auto;flex:none;text-align:center;font-size:12px;font-weight:800;color:var(--muted)}
 .act .st .badge{display:inline-flex;width:30px;height:30px;border-radius:50%;align-items:center;justify-content:center;
-  border:2px solid var(--line);color:#fff;margin-bottom:3px}
+  border:2px solid var(--line);color:var(--on-solid);margin-bottom:3px}
 .act.done .st{color:var(--good)} .act.done .st .badge{background:var(--good);border-color:var(--good)}
 /* ---------- activity engine ---------- */
 .aprog{display:flex;align-items:center;gap:12px;margin:14px 0}
@@ -152,9 +177,9 @@ pre.code{background:#12233d;color:#dceaff;border-radius:12px;padding:14px 16px;o
   display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:var(--navy)}
 .opt:hover{border-color:var(--navy)}
 .opt.correct{background:var(--goodbg);border-color:var(--good)}
-.opt.correct .key{background:var(--good);color:#fff;border-color:var(--good)}
+.opt.correct .key{background:var(--good);color:var(--on-solid);border-color:var(--good)}
 .opt.wrong{background:var(--badbg);border-color:var(--bad)}
-.opt.wrong .key{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt.wrong .key{background:var(--bad);color:var(--on-solid);border-color:var(--bad)}
 .opt:disabled{cursor:default;opacity:1}
 .feedback{display:none;margin-top:16px;border-radius:14px;padding:14px 16px;font-size:14.5px;line-height:1.65}
 .feedback.on{display:block;animation:fade .25s ease}
@@ -170,8 +195,8 @@ pre.code{background:#12233d;color:#dceaff;border-radius:12px;padding:14px 16px;o
 .tfbtns{display:flex;gap:9px}
 .tfbtns button{flex:1;border-radius:12px;border:2px solid var(--line);background:var(--card2);
   font-weight:800;font-size:15px;padding:11px;color:var(--ink)}
-.tfbtns button.sel-t{background:var(--good);border-color:var(--good);color:#fff}
-.tfbtns button.sel-f{background:var(--bad);border-color:var(--bad);color:#fff}
+.tfbtns button.sel-t{background:var(--good);border-color:var(--good);color:var(--on-solid)}
+.tfbtns button.sel-f{background:var(--bad);border-color:var(--bad);color:var(--on-solid)}
 .tfrow .why{display:none;font-size:13.8px;line-height:1.6;color:var(--muted)}
 .tfrow.checked .why{display:block}
 .tfrow.checked.ok .stmt::after{content:" ✓";color:var(--good);font-weight:900}
@@ -258,7 +283,8 @@ pre.code{background:#12233d;color:#dceaff;border-radius:12px;padding:14px 16px;o
 .resumebox .btn.ghost{flex:0 1 auto}
 footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px;line-height:1.7}
 @media(max-width:560px){
-  .brand small{display:none} .brand{font-size:13.5px;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .brand small{display:none} .brand-full{display:none} .brand-short{display:inline}
+  .brand{font-size:13.5px;min-width:0;overflow:hidden;text-overflow:ellipsis}
   .topbar-in{gap:6px;padding:10px 12px} .pill{padding:6px 8px;font-size:12.5px;gap:4px}
   .iconbtn{width:38px;height:38px;flex:none}
   .qcard{padding:18px 16px} .hero{padding:22px 18px}
@@ -277,10 +303,11 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px;line-
 </head>
 <body>
 <header class="topbar"><div class="topbar-in">
-  <div class="brand">Ôn tập KTCK1 · Tin học 10<small>Trường THPT Nguyễn Sinh Sắc · 2026–2027</small></div>
+  <div class="brand"><span class="brand-full">Ôn tập KTCK1 · Tin học 10</span><span class="brand-short">Ôn tập Tin 10</span><small>Trường THPT Nguyễn Sinh Sắc · 2026–2027</small></div>
   <div class="spacer"></div>
   <span class="pill streak" id="streakPill" title="Chuỗi trả lời đúng liên tiếp"></span>
   <span class="pill xp" id="xpPill" title="Điểm kinh nghiệm"></span>
+  <button class="iconbtn" id="themeBtn" aria-label="Chuyển sang giao diện tối"></button>
   <button class="iconbtn" id="soundBtn" aria-label="Bật/tắt âm thanh"></button>
 </div></header>
 <main class="wrap" id="app"></main>
@@ -515,7 +542,7 @@ var STORAGE_KEY="on-tap-ktck1-tin-hoc-10:v1";
    để tiến độ đã lưu không mất; chỉ bổ sung sound (bật/tắt âm thanh) và
    drafts (bài đang làm dở theo từng phần luyện tập). Bản lưu cũ thiếu hai
    trường này vẫn đọc được bình thường. */
-function defaultState(){return {xp:0,streak:0,best:{},done:{},essay:{},sound:true,drafts:{}};}
+function defaultState(){return {xp:0,streak:0,best:{},done:{},essay:{},sound:true,theme:null,drafts:{}};}
 function cleanCount(v){v=Math.floor(Number(v));return isFinite(v)&&v>0?v:0;}
 function isPermutation(a,n){ if(!Array.isArray(a)||a.length!==n)return false;
  var seen={}; for(var i=0;i<n;i++){ var v=a[i];
@@ -588,6 +615,7 @@ function loadState(){
   if(p.essay&&typeof p.essay==="object")Object.keys(p.essay).forEach(function(k){
    if(/^[0-2]$/.test(k)&&p.essay[k])s.essay[k]=true;});
   s.sound=p.sound!==false;
+  s.theme=(p.theme==="light"||p.theme==="dark")?p.theme:null;
   if(p.drafts&&typeof p.drafts==="object")Object.keys(p.drafts).forEach(function(k){
    var d=cleanDraft(k,p.drafts[k]); if(d)s.drafts[k]=d; });
  }catch(e){/* trình duyệt chặn bộ nhớ: vẫn học được, chỉ không lưu qua lần mở sau */}
@@ -636,6 +664,8 @@ var ICON={
  star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>',
  sound:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9.4 9.4 0 0 1 0 13"/></svg>',
  mute:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="m16 9 6 6M22 9l-6 6"/></svg>',
+ moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/></svg>',
+ sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5 5l1.8 1.8M17.2 17.2 19 19M19 5l-1.8 1.8M6.8 17.2 5 19"/></svg>',
  back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>',
  check:'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>',
@@ -646,6 +676,19 @@ var ICON={
  essay:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l4 4v14H5z"/><path d="M9 12h7M9 16h7M9 8h4"/></svg>',
  mix:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h4l10 10h2M20 7h-2l-4 4M4 17h4l2.5-2.5"/><path d="m17 4 3 3-3 3M17 14l3 3-3 3"/></svg>'
 };
+function resolvedTheme(){
+ return document.documentElement.getAttribute("data-theme")==="dark"?"dark":"light";}
+function applyTheme(t){
+ document.documentElement.setAttribute("data-theme",t);
+ document.documentElement.style.colorScheme=t;
+ var m=document.querySelector('meta[name="theme-color"]');
+ if(m)m.setAttribute("content",t==="dark"?"#0d1521":"#edf1f7");}
+if(window.matchMedia){
+ var themeMq=window.matchMedia("(prefers-color-scheme: dark)");
+ var onSystemTheme=function(e){
+  if(!state.theme){applyTheme(e.matches?"dark":"light");renderTop();}};
+ if(themeMq.addEventListener)themeMq.addEventListener("change",onSystemTheme);
+ else if(themeMq.addListener)themeMq.addListener(onSystemTheme);}
 function renderTop(){
  document.getElementById("xpPill").innerHTML=ICON.star+" "+state.xp+'<span class="xp-unit"> XP</span>';
  document.getElementById("streakPill").innerHTML=ICON.flame+" "+state.streak;
@@ -653,9 +696,17 @@ function renderTop(){
  sb.innerHTML=soundOn?ICON.sound:ICON.mute;
  sb.setAttribute("aria-pressed",soundOn?"true":"false");
  sb.title=soundOn?"Âm thanh đang bật":"Âm thanh đang tắt";
+ var dark=resolvedTheme()==="dark", tb=document.getElementById("themeBtn");
+ tb.innerHTML=dark?ICON.sun:ICON.moon;
+ tb.setAttribute("aria-pressed",dark?"true":"false");
+ tb.setAttribute("aria-label",dark?"Chuyển sang giao diện sáng":"Chuyển sang giao diện tối");
+ tb.title=dark?"Giao diện tối — bấm để chuyển sang sáng":"Giao diện sáng — bấm để chuyển sang tối";
 }
 document.getElementById("soundBtn").addEventListener("click",function(){
  soundOn=!soundOn; state.sound=soundOn; saveState(); renderTop(); if(soundOn)sClick(); });
+document.getElementById("themeBtn").addEventListener("click",function(){
+ var next=resolvedTheme()==="dark"?"light":"dark";
+ state.theme=next; saveState(); applyTheme(next); renderTop(); sClick(); });
 function addXP(n){ state.xp+=n; saveState(); renderTop(); }
 function hit(ok){ state.streak=ok?state.streak+1:0; saveState(); renderTop(); }
 function confetti(){ var box=document.createElement("div"); box.className="confetti";
@@ -730,7 +781,7 @@ function showHome(){
  LESSONS.map(function(l){return '<div class="ovrow"><b>'+esc(l.n)+'</b><span>'+esc(l.y)+'</span></div>';}).join("")+
  '</details>';
  h+='<div class="savebox"><div><b>Tiến độ tự động lưu trên máy này</b>'+
- '<span>XP, chuỗi đúng, điểm cao nhất, các buổi đã hoàn thành, bài đang làm dở và cài đặt âm thanh còn nguyên khi mở lại trang trên cùng máy, cùng trình duyệt.</span></div>'+
+ '<span>XP, chuỗi đúng, điểm cao nhất, các buổi đã hoàn thành, bài đang làm dở, cài đặt âm thanh và lựa chọn giao diện sáng/tối còn nguyên khi mở lại trang trên cùng máy, cùng trình duyệt.</span></div>'+
  '<button class="btn ghost" id="resetBtn">Làm lại từ đầu</button></div>';
  h+='<footer>Ôn tập KTCK1 · Tin học 10 · Năm học 2026–2027<br>30 câu trắc nghiệm lấy từ 6 đề ôn tập đã phát cho học sinh.</footer>';
  app.innerHTML=h; window.scrollTo(0,0);
@@ -748,8 +799,8 @@ function showHome(){
    resetBtn.classList.add("danger");
    resetTimer=setTimeout(function(){resetArmed=false;resetBtn.textContent="Làm lại từ đầu";
     resetBtn.classList.remove("danger");},4000);return;}
-  clearTimeout(resetTimer); var keepSound=state.sound;
-  state=defaultState(); state.sound=keepSound; soundOn=keepSound;
+  clearTimeout(resetTimer); var keepSound=state.sound, keepTheme=state.theme;
+  state=defaultState(); state.sound=keepSound; state.theme=keepTheme; soundOn=keepSound;
   saveState(); renderTop(); sClick(); showHome();};
 }
 /* ================= BUỔI HỌC ================= */
@@ -1243,6 +1294,7 @@ function runOrder(sid,draft){
  }
  render();
 }
+if(state.theme)applyTheme(state.theme);
 renderTop();
 var bootDraft=openDraft();
 if(bootDraft)resumeDraft(bootDraft); else showHome();
