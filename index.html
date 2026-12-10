@@ -282,6 +282,79 @@ pre.code{background:#12233d;color:#dceaff;border-radius:12px;padding:14px 16px;o
 .resumebox .btn{flex:1 1 150px}
 .resumebox .btn.ghost{flex:0 1 auto}
 footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px;line-height:1.7}
+footer .adminlink{margin-top:10px;background:var(--card);color:var(--navy);
+  border:1.5px solid var(--navy);border-radius:999px;padding:9px 18px;font-weight:800;font-size:13.5px}
+/* ---------- quản trị ngân hàng câu hỏi ---------- */
+.adminhead{background:linear-gradient(135deg,#1e3a5f,#274f80);color:#fff;border-radius:20px;
+  padding:22px;box-shadow:var(--shadow)}
+.adminhead h2{margin:0 0 6px;font-size:clamp(21px,4vw,28px);font-weight:900;line-height:1.25}
+.adminhead p{margin:0;opacity:.93;font-size:14.5px;line-height:1.6;max-width:720px}
+.adminstats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+@media(min-width:720px){.adminstats{grid-template-columns:repeat(4,1fr)}}
+.astat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow)}
+.astat b{display:block;color:var(--navy);font-size:23px;line-height:1.1}
+.astat span{color:var(--muted);font-size:12.5px;font-weight:700}
+.admintabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 14px}
+.admintabs button{border:2px solid var(--navy);background:transparent;color:var(--navy);
+  border-radius:999px;padding:9px 16px;font-weight:800;font-size:14px}
+.admintabs button.on{background:#1e3a5f;color:#fff;border-color:#1e3a5f}
+.adminpanel{background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:20px;box-shadow:var(--shadow)}
+.adminpanel h3{margin:0 0 6px;color:var(--navy);font-size:18px}
+.adminpanel h4{margin:20px 0 8px;color:var(--navy);font-size:15.5px}
+.adminpanel p.lead{margin:0 0 14px;color:var(--muted);font-size:14px;line-height:1.65}
+.fgrid{display:grid;gap:13px}
+@media(min-width:720px){.fgrid.two{grid-template-columns:1fr 1fr}}
+.field label{display:block;font-weight:800;color:var(--navy);font-size:13.5px;margin-bottom:6px}
+.field small{display:block;color:var(--muted);font-size:12.5px;line-height:1.55;margin-top:5px}
+.field input,.field select,.field textarea{width:100%;border:1.5px solid var(--line);
+  background:var(--card2);color:var(--ink);border-radius:12px;padding:11px 13px;
+  font-family:inherit;font-size:16px;line-height:1.55}
+.field textarea{resize:vertical;min-height:74px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--navy);outline-offset:1px}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btnrow .btn{flex:1 1 190px}
+.statusbox{display:none;margin-top:14px;border-radius:13px;padding:13px 15px;
+  font-size:14px;line-height:1.65;background:var(--card2);border:1px solid var(--line)}
+.statusbox.on{display:block}
+.statusbox.good{background:var(--goodbg);border-color:var(--good)}
+.statusbox.bad{background:var(--badbg);border-color:var(--bad)}
+.statusbox.warn{background:color-mix(in srgb,var(--amber) 13%,var(--card));border-color:var(--amber)}
+.statusbox b{color:var(--navy)} .statusbox.good b{color:var(--good)} .statusbox.bad b{color:var(--bad)}
+.connline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;font-size:13.5px;font-weight:700}
+.connpill{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:6px 12px;
+  background:var(--card2);border:1px solid var(--line);color:var(--muted)}
+.connpill i{width:9px;height:9px;border-radius:50%;background:var(--amber);flex:none}
+.connpill.ok{color:var(--good);border-color:var(--good)} .connpill.ok i{background:var(--good)}
+.connpill.err{color:var(--bad);border-color:var(--bad)} .connpill.err i{background:var(--bad)}
+.tfedit{display:grid;gap:9px;border:1px solid var(--line);border-radius:14px;padding:13px;background:var(--card2)}
+.tfedit .row{display:grid;gap:9px}
+@media(min-width:720px){.tfedit .row{grid-template-columns:1fr 130px}}
+.qlist{display:grid;gap:11px;margin-top:14px}
+.qitem{border:1px solid var(--line);border-radius:15px;padding:15px;background:var(--card2)}
+.qitem .meta{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:8px}
+.qitem .meta span{font-size:11.5px;font-weight:800;border-radius:999px;padding:4px 10px;
+  background:color-mix(in srgb,var(--navy) 12%,var(--card));color:var(--navy)}
+.qitem .meta span.custom{background:color-mix(in srgb,var(--amber) 18%,var(--card));color:var(--amber)}
+.qitem p{margin:0;font-size:14.8px;line-height:1.6;font-weight:600;overflow-wrap:anywhere}
+.qitem .sub{margin-top:5px;color:var(--muted);font-size:13px;line-height:1.55;font-weight:500;overflow-wrap:anywhere}
+.qitem .ops{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.qitem .ops button{border-radius:11px;padding:9px 15px;font-weight:800;font-size:13.5px;
+  border:1.5px solid var(--navy);background:transparent;color:var(--navy)}
+.qitem .ops button.del{border-color:#8f1d18;color:#8f1d18}
+:root[data-theme="dark"] .qitem .ops button.del{border-color:#ff9a93;color:#ff9a93}
+.qitem .ops button.del.armed{background:#8f1d18;color:#fff}
+.emptybox{border:1.5px dashed var(--line);border-radius:15px;padding:22px;text-align:center;
+  color:var(--muted);font-size:14.5px;line-height:1.65}
+.guidesteps{margin:0;padding-left:22px;display:grid;gap:9px;font-size:14.5px;line-height:1.7}
+.guidesteps b{color:var(--navy)}
+code.inline{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;
+  background:var(--card2);border:1px solid var(--line);border-radius:7px;padding:1px 6px;overflow-wrap:anywhere}
+.scriptbox{width:100%;min-height:300px;border:1.5px solid var(--line);border-radius:13px;
+  background:#12233d;color:#dceaff;padding:14px;font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:12.5px;line-height:1.6;resize:vertical}
+.loadingbox{text-align:center;padding:54px 20px;color:var(--muted);font-size:15px;line-height:1.7}
+.loadingbox b{color:var(--navy);font-size:19px;display:block;margin-bottom:6px}
 @media(max-width:560px){
   .brand small{display:none} .brand-full{display:none} .brand-short{display:inline}
   .brand{font-size:13.5px;min-width:0;overflow:hidden;text-overflow:ellipsis}
@@ -318,15 +391,15 @@ var SESSIONS=[
 {id:1,acc:"var(--teal)",accHex:"#0e7c86",tag:"Buổi 1 · 45 phút",title:"Chủ đề A, B, D — Máy tính, mạng và ứng xử số",
  points:"4,0 điểm",lessons:"Bài 1, 2, 7, 8, 9, 10, 11",
  goal:"Thuộc các khái niệm, phân biệt được các cặp dễ nhầm và nắm quy tắc an toàn, bản quyền.",
- steps:["Đọc 7 thẻ kiến thức phải nhớ","Trắc nghiệm câu 1–14","Đúng – Sai, điền khuyết, kéo thả"]},
+ steps:["Đọc 7 thẻ kiến thức phải nhớ","Trắc nghiệm 20 câu rút ngẫu nhiên từ ngân hàng","Đúng – Sai, điền khuyết, kéo thả (đổi bộ mỗi lượt)"]},
 {id:2,acc:"var(--amber)",accHex:"#c26a00",tag:"Buổi 2 · 45 phút",title:"Chủ đề E — Thiết kế đồ họa với Inkscape",
  points:"3,0 điểm",lessons:"Bài 12, 13, 14, 15",
  goal:"Nhớ thuộc tính hình khối, phép ghép và quy trình làm sản phẩm, xuất PNG.",
- steps:["Đọc 4 thẻ kiến thức phải nhớ","Trắc nghiệm câu 15–22","Đúng – Sai, điền khuyết, kéo thả"]},
+ steps:["Đọc 4 thẻ kiến thức phải nhớ","Trắc nghiệm 12 câu rút ngẫu nhiên từ ngân hàng","Đúng – Sai, điền khuyết, kéo thả (đổi bộ mỗi lượt)"]},
 {id:3,acc:"var(--violet)",accHex:"#6346b8",tag:"Buổi 3 · 45 phút",title:"Chủ đề F — Lập trình Python",
  points:"3,0 điểm",lessons:"Bài 16, 17, 18, 19",
  goal:"Đọc được code, tính đúng kết quả, không nhầm input() trả về xâu kí tự.",
- steps:["Đọc 4 thẻ kiến thức phải nhớ","Trắc nghiệm câu 23–30","Đúng – Sai, điền khuyết, kéo thả"]}
+ steps:["Đọc 4 thẻ kiến thức phải nhớ","Trắc nghiệm 12 câu rút ngẫu nhiên từ ngân hàng","Đúng – Sai, điền khuyết, kéo thả (đổi bộ mỗi lượt)"]}
 ];
 var LESSONS=[
 {s:1,n:"Bài 1. Thông tin và xử lí thông tin",y:"Quá trình xử lí thông tin 3 bước; phân biệt thông tin và dữ liệu; chuyển đổi đơn vị lưu trữ (hơn kém nhau 1024 lần).",
@@ -375,7 +448,9 @@ var LESSONS=[
  must:"Biểu thức lôgic chỉ nhận True/False. and đúng khi cả hai đúng; or sai khi cả hai sai; not đảo ngược. if: sau điều kiện có dấu “:”, khối lệnh thụt lề (1 tab/4 cách).",
  trap:"Bài 19 không dạy elif; nhiều điều kiện dùng if lồng nhau. Quên “:” và sai thụt lề là lỗi thường gặp."}
 ];
-/* 30 câu trắc nghiệm củng cố của đề cương (lấy từ 6 đề ôn tập), xếp theo buổi.
+/* Ngân hàng 78 câu trắc nghiệm theo SGK Tin học 10 (Kết nối tri thức),
+   phạm vi Bài 1, 2, 7–19: buổi 1 có 36 câu, buổi 2 và 3 mỗi buổi 21 câu.
+   Mỗi lượt làm rút ngẫu nhiên một phần để học sinh gặp câu mới khi làm lại.
    [buổi, câu hỏi, [4 phương án], chỉ số đáp án đúng, lí do, code?] */
 var MC=[
 [1,"Trong các phát biểu sau, phát biểu nào đúng về các đơn vị lưu trữ dữ liệu?",["1 GB = 1000 MB","1 MB = 1024 KB","1 KB = 1000 byte","1 byte = 10 bit"],1,"1 MB = 1024 KB, 1 byte = 8 bit. Các đơn vị lưu trữ hơn kém nhau 1024 lần."],
@@ -407,91 +482,327 @@ var MC=[
 [3,"Một bạn viết chương trình tính tiền bán hàng như sau. Khi nhập giá 20000, chương trình in ra ‘200002000020000’ thay vì 60000. Nguyên nhân là gì?",["Lệnh print viết sai cú pháp","Biến gia là xâu kí tự (do input() trả về xâu) nên phép nhân lặp lại xâu thay vì nhân số","Biến so_luong chưa được gán giá trị","Thiếu lệnh int() ở dòng print(tong)"],1,"input() luôn trả về xâu; '20000' * 3 lặp xâu 3 lần. Phải viết gia = int(input(...)).","gia = input('Nhập giá một món hàng: ')\nso_luong = 3\ntong = gia * so_luong\nprint(tong)"],
 [3,"Bạn Bình viết đoạn chương trình sau để kiểm tra một số có nằm trong khoảng từ 3 đến 5 hay không. Với x = 4, chương trình sẽ in ra dòng nào?",["'Ngoài khoảng'","'Trong khoảng'","Báo lỗi","Không in ra gì"],1,"4 không nhỏ hơn 3 và không lớn hơn 5 nên điều kiện sai, chạy nhánh else.","x = 4\nif x < 3 or x > 5:\n    print('Ngoài khoảng')\nelse:\n    print('Trong khoảng')"],
 [3,"Cho đoạn chương trình Python sau. Dòng chữ nào được in ra màn hình?",["Bật đèn","Tắt đèn","Báo lỗi vì điều kiện không phải là phép so sánh","Không in ra gì"],0,"Điều kiện là biến kiểu bool có giá trị True.","troi_toi = True\nif troi_toi:\n    print('Bật đèn')\nelse:\n    print('Tắt đèn')"],
-[3,"Để kiểm tra điều kiện vào vườn quốc gia, một học sinh viết đoạn chương trình sau. Khi chạy chương trình, màn hình sẽ hiển thị nội dung nào?",["Được vào","Báo lỗi vì không dùng được or trong lệnh if","Không in ra gì","Không được vào"],3,"15 >= 18 sai và co_ve là False nên cả hai vế của or đều sai, chạy nhánh else.","tuoi = 15\nco_ve = False\nif tuoi >= 18 or co_ve:\n    print('Được vào')\nelse:\n    print('Không được vào')"]
+[3,"Để kiểm tra điều kiện vào vườn quốc gia, một học sinh viết đoạn chương trình sau. Khi chạy chương trình, màn hình sẽ hiển thị nội dung nào?",["Được vào","Báo lỗi vì không dùng được or trong lệnh if","Không in ra gì","Không được vào"],3,"15 >= 18 sai và co_ve là False nên cả hai vế của or đều sai, chạy nhánh else.","tuoi = 15\nco_ve = False\nif tuoi >= 18 or co_ve:\n    print('Được vào')\nelse:\n    print('Không được vào')"],
+[1,"Thông tin sau khi đã được đưa vào máy tính để lưu trữ, xử lí được gọi là gì?",["Dữ liệu","Chương trình","Phần mềm","Thiết bị"],0,"Dữ liệu là thông tin đã đưa vào máy tính; thông tin là hiểu biết con người thu nhận được."],
+[1,"Một USB còn trống 2 GB. Em chép vào USB một thư mục ảnh dung lượng 1536 MB. Với quy ước 1 GB = 1024 MB, sau khi chép USB còn trống bao nhiêu MB?",["512 MB","1024 MB","1536 MB","2048 MB"],0,"2 GB = 2048 MB; 2048 − 1536 = 512 MB còn trống."],
+[1,"Thiết bị nào sau đây là thiết bị thông minh?",["Quạt điện điều chỉnh bằng núm xoay","Nồi cơm điện cơ chỉ có nút nấu và hâm","Máy giặt kết nối Wi-Fi, điều khiển và báo trạng thái qua ứng dụng trên điện thoại","Đồng hồ treo tường chạy kim"],2,"Thiết bị thông minh hoạt động tự chủ nhờ phần mềm điều khiển và tương tác tự động qua mạng."],
+[1,"Internet vạn vật (IoT) giúp các thiết bị thông minh làm được điều gì?",["Chỉ hoạt động khi có người bấm nút trực tiếp","Tự thu thập, trao đổi và xử lí dữ liệu với nhau qua mạng","Không cần dùng điện","Thay thế hoàn toàn máy tính"],1,"IoT kết nối các thiết bị thông minh để thu thập, xử lí dữ liệu tự động."],
+[1,"Trên màn hình điện thoại thông minh, thanh trạng thái thường hiển thị thông tin nào?",["Nội dung tin nhắn đang soạn","Danh sách ứng dụng đã cài","Ảnh nền của màn hình chính","Giờ, mức pin và tình trạng sóng, kết nối"],3,"Thanh trạng thái cho biết giờ, pin, sóng và tình trạng kết nối."],
+[1,"Điện thoại thông minh khác điện thoại thường chủ yếu ở điểm nào?",["Có hệ điều hành và cài đặt, chạy được nhiều ứng dụng","Chỉ gọi điện được","Không cần sạc pin","Không kết nối được mạng"],0,"Điện thoại thông minh thuộc nhóm PDA: có hệ điều hành như iOS, Android và chạy được nhiều ứng dụng."],
+[1,"Thiết bị nào dùng để nối các mạng LAN với nhau, chẳng hạn nối mạng của trường với Internet?",["Hub","Switch","Router","Cáp mạng"],2,"Hub và Switch chỉ chuyển dữ liệu trong LAN; Router nối các LAN với nhau."],
+[1,"Thuê máy chủ ảo và dung lượng lưu trữ trên đám mây để tự cài đặt phần mềm thuộc mô hình dịch vụ nào?",["SaaS (phần mềm dịch vụ)","PaaS (nền tảng dịch vụ)","IaaS (hạ tầng dịch vụ)","LAN (mạng cục bộ)"],2,"IaaS cung cấp hạ tầng; PaaS cung cấp nền tảng; SaaS cung cấp phần mềm dùng ngay như Google Docs."],
+[1,"Loại mã độc nào là phần mềm hoàn chỉnh, có thể tự lây lan qua mạng mà không cần gắn vào phần mềm khác?",["Virus","Worm (sâu máy tính)","Trojan","Phần mềm diệt virus"],1,"Worm tự lây qua mạng; virus là đoạn mã phải gắn với phần mềm khác mới hoạt động."],
+[1,"Khi bị bắt nạt, quấy rối trên mạng xã hội, việc làm đúng nhất là gì?",["Đáp trả bằng lời lẽ nặng nề hơn","Đăng thông tin cá nhân của người kia để trả đũa","Lưu lại bằng chứng, chặn tài khoản quấy rối và báo cho người lớn hoặc nhà trường","Xoá hết mọi thứ và im lặng chịu đựng"],2,"Giữ bằng chứng, chặn nguồn quấy rối và nhờ người lớn, nhà trường hỗ trợ."],
+[1,"Trang igiaoduc.vn được giới thiệu trong bài học là gì?",["Trang bán thiết bị điện tử","Kho học liệu mở phục vụ học tập, có học liệu số và sách giáo khoa","Mạng xã hội của học sinh","Trang chơi trò chơi trực tuyến"],1,"igiaoduc.vn là kho học liệu mở với Học liệu số, SGK, Dư địa chí."],
+[1,"Khi dùng Google Translate để dịch một đoạn văn học tập, em cần lưu ý điều gì?",["Bản dịch máy luôn đúng tuyệt đối","Chỉ dịch được khi gõ từng từ một","Không dịch được từ tệp","Bản dịch máy có thể chưa chuẩn, cần đọc lại và chỉnh sửa cho đúng ngữ cảnh"],3,"Google Translate nhập được bằng gõ, giọng nói hoặc từ tệp, nhưng bản dịch có thể chưa chuẩn."],
+[1,"Quyền đặt tên cho tác phẩm và bảo vệ sự toàn vẹn của tác phẩm thuộc nhóm quyền nào của tác giả?",["Quyền tài sản","Quyền nhân thân","Quyền cho thuê","Quyền sao chép"],1,"Quyền nhân thân gồm đặt tên, công bố và bảo vệ toàn vẹn tác phẩm."],
+[1,"Một phần mềm được mua quyền sử dụng cho 1 máy tính. Cài thêm phần mềm đó lên máy thứ hai khi chưa mua thêm quyền là hành vi nào?",["Được phép vì đã trả tiền một lần","Chỉ vi phạm nếu bán lại cho người khác","Vi phạm bản quyền phần mềm","Được phép nếu hai máy cùng một nhà"],2,"Quyền sử dụng tính theo số máy; cài thêm máy thứ hai là vi phạm."],
+[2,"Thiết kế đồ họa là việc gì?",["Truyền thông điệp bằng hình ảnh, chữ và ý tưởng","Chỉ chụp ảnh bằng máy ảnh","Chỉ viết chương trình máy tính","Sửa chữa phần cứng máy tính"],0,"Thiết kế đồ họa truyền thông điệp bằng hình ảnh, chữ và ý tưởng."],
+[2,"Inkscape là phần mềm dùng để làm gì?",["Soạn thảo văn bản","Thiết kế đồ họa vectơ","Nghe nhạc","Diệt virus"],1,"Inkscape là phần mềm thiết kế đồ họa vectơ."],
+[2,"Muốn thay đổi số đỉnh của một hình sao trong Inkscape, em chỉnh thuộc tính nào?",["W, H","Rx, Ry","Corners","Spoke ratio"],2,"Corners là số đỉnh; Spoke ratio chỉnh độ nhọn của cánh sao."],
+[2,"Phép Exclusion (loại trừ) hai hình chồng lên nhau cho kết quả nào?",["Chỉ giữ phần chung","Giữ các phần không giao nhau, loại bỏ phần chung","Hợp cả hai hình thành một đối tượng duy nhất","Chia hình lớp dưới thành nhiều phần"],1,"Exclusion loại bỏ phần giao, giữ lại các phần còn lại của hai hình."],
+[2,"Để hợp hai hình thành một đối tượng duy nhất bằng phím tắt, em nhấn tổ hợp nào?",["Ctrl + -","Ctrl + *","Ctrl + +","Ctrl + /"],2,"Union: Ctrl + +; Difference: Ctrl + -; Intersection: Ctrl + *; Division: Ctrl + /."],
+[2,"Khi vẽ đường bằng công cụ Pen, cách nào kết thúc việc vẽ một đường?",["Nhấn Enter hoặc nháy đúp chuột","Nhấn phím Shift","Đóng phần mềm","Nháy vào bảng màu"],0,"Kết thúc đường vẽ bằng Enter hoặc nháy đúp chuột."],
+[2,"Muốn đưa một dòng chữ chạy theo đường cong đã vẽ, em dùng lệnh nào?",["File/Export PNG Image","Text/Put on Path","Object/Ungroup","Edit/Undo"],1,"Text/Put on Path đưa văn bản chạy theo đối tượng đường."],
+[2,"Khi vẽ thêm một hình mới chồng lên hình đã vẽ trước, hình mới sẽ nằm ở đâu?",["Lớp dưới, bị hình cũ che","Cùng lớp và hoà vào hình cũ","Lớp trên, che phần hình cũ bị chồng lên","Ngoài vùng làm việc"],2,"Hình vẽ sau nằm ở lớp trên; khi hoàn thiện có thể sắp xếp lại thứ tự lớp."],
+[3,"Ngôn ngữ lập trình bậc cao có đặc điểm nào?",["Câu lệnh gần ngôn ngữ tự nhiên và cần chương trình dịch để máy thực hiện","Máy tính hiểu trực tiếp, không cần dịch","Chỉ dùng số 0 và 1","Chỉ viết được cho một loại máy duy nhất"],0,"Ngôn ngữ bậc cao gần ngôn ngữ tự nhiên nên cần chương trình dịch."],
+[3,"Dấu nhắc >>> trong Python xuất hiện ở chế độ làm việc nào?",["Soạn thảo chương trình","Gõ lệnh trực tiếp","Xuất ảnh","Cài đặt phần mềm"],1,"Chế độ gõ lệnh trực tiếp có dấu nhắc >>> và thực hiện lệnh ngay."],
+[3,"Tên biến nào sau đây hợp lệ trong Python?",["2diem","diem-so","diem_2","class"],2,"Tên biến gồm chữ cái, chữ số, gạch dưới; không bắt đầu bằng số và không trùng từ khoá như class."],
+[3,"Cho lệnh Python sau. Kết quả in ra màn hình là gì?",["50","196","80","36"],0,"Luỹ thừa trước: 4 ** 2 = 16; nhân trước cộng: 3 × 16 = 48; 2 + 48 = 50.","print(2 + 3 * 4 ** 2)"],
+[3,"Muốn nhập một số thực từ bàn phím và lưu vào biến a, lệnh đúng là gì?",["a = input()","a = int(input())","a = float(input())","a = print(input())"],2,"input() trả về xâu; float() chuyển xâu thành số thực."],
+[3,"Cho đoạn chương trình Python sau. Khi người dùng nhập 2.5, chương trình in ra gì?",["5","5.0","2.52.5","Báo lỗi"],1,"a là số thực 2.5 nên a * 2 = 5.0.","a = float(input('Nhập một số: '))\nprint(a * 2)"],
+[3,"Cho đoạn chương trình Python sau với x = 7. Dòng chữ nào được in ra màn hình?",["Trong khoảng","Ngoài khoảng","Báo lỗi","Không in ra gì"],0,"7 >= 5 đúng và 7 < 10 đúng nên phép and đúng, chạy nhánh if.","x = 7\nif x >= 5 and x < 10:\n    print('Trong khoảng')\nelse:\n    print('Ngoài khoảng')"],
+[3,"Trong Python, phép so sánh hai giá trị bằng nhau được viết là gì?",["=","==","=<","!="],1,"Dấu = là lệnh gán; == mới là so sánh bằng, != là so sánh khác."],
+[1,"Một ứng dụng chấm bài nhận đáp án của học sinh, tính điểm rồi hiển thị bảng điểm lên màn hình. Việc hiển thị bảng điểm thuộc bước nào trong quá trình xử lí thông tin?",["Tiếp nhận dữ liệu","Xử lí dữ liệu","Đưa ra kết quả","Lưu trữ là bước thứ tư"],2,"Hiển thị, in ra hoặc lưu lại đều là cách đưa ra kết quả; quá trình chỉ có 3 bước."],
+[1,"Hoạt động nào sau đây thể hiện rõ vai trò của tin học và thiết bị thông minh trong đời sống hiện đại?",["Học sinh học trực tuyến, nộp bài và nhận phản hồi qua mạng","Viết thư tay rồi gửi qua bưu điện","Đọc sách in trong thư viện","Dùng thước kẻ để đo chiều dài bàn học"],0,"Học trực tuyến cho thấy tin học thay đổi cách học tập, làm việc và giao tiếp."],
+[1,"Trên điện thoại thông minh, thanh truy cập nhanh thường dùng để làm gì?",["Hiển thị giờ và mức pin","Đặt các ứng dụng thường dùng để mở nhanh","Chứa toàn bộ cài đặt của máy","Hiển thị nội dung trang web"],1,"Thanh truy cập nhanh chứa ứng dụng hay dùng; giờ và pin nằm ở thanh trạng thái."],
+[1,"Một nhóm học sinh thuê nền tảng đám mây để đưa ứng dụng của mình lên mạng mà không phải tự quản lí máy chủ. Đây là mô hình dịch vụ nào?",["SaaS (phần mềm dịch vụ)","PaaS (nền tảng dịch vụ)","IaaS (hạ tầng dịch vụ)","Mạng LAN"],1,"PaaS cung cấp nền tảng để phát triển, triển khai ứng dụng; SaaS là phần mềm dùng ngay, IaaS là hạ tầng."],
+[1,"Cách nào sau đây giúp bảo vệ tài khoản cá nhân tốt nhất?",["Dùng chung một mật khẩu đơn giản cho mọi tài khoản","Chia sẻ mật khẩu cho bạn thân giữ hộ","Dùng mật khẩu riêng, khó đoán và bật xác thực hai lớp nếu có","Ghi mật khẩu vào ghi chú công khai trên mạng xã hội"],2,"Mật khẩu riêng, khó đoán và xác thực hai lớp giúp giảm nguy cơ bị chiếm tài khoản."],
+[1,"Khi đọc một tin gây sốc trên mạng xã hội, em nên làm gì trước khi chia sẻ?",["Chia sẻ ngay để mọi người cùng biết","Kiểm tra nguồn tin và đối chiếu với nguồn chính thống","Chỉ cần xem số lượt thích là đủ tin","Sửa lại tiêu đề cho hấp dẫn hơn rồi chia sẻ"],1,"Tin giả là một nguy cơ trên không gian mạng; cần kiểm chứng nguồn trước khi lan truyền."],
+[1,"Ngoài gõ văn bản, Google Translate còn cho phép nhập nội dung cần dịch bằng cách nào?",["Chỉ bằng cách chụp ảnh màn hình","Bằng giọng nói hoặc từ tệp","Chỉ bằng cách vẽ tay","Không có cách nào khác"],1,"Google Translate có 3 cách nhập: gõ, giọng nói và từ tệp."],
+[1,"Khi dùng một bức ảnh của người khác trong bài thuyết trình học tập, cách ứng xử đúng là gì?",["Cắt bỏ tên tác giả để bài trông gọn hơn","Ghi rõ nguồn và tên tác giả, chỉ dùng trong phạm vi được phép","Nhận là ảnh do mình chụp","Đăng bán lại bức ảnh sau khi thuyết trình"],1,"Tôn trọng bản quyền gồm ghi nguồn, nêu tên tác giả và không dùng vượt phạm vi được phép."],
+[2,"Muốn tạo một cung tròn thay vì hình tròn đầy đủ trong Inkscape, em điều chỉnh thuộc tính nào của hình tròn/elip?",["Corners","Spoke ratio","Start và End (góc điểm đầu, điểm cuối)","W và H"],2,"Start, End xác định góc bắt đầu và kết thúc của cung; Corners và Spoke ratio thuộc về hình sao."],
+[2,"Phím tắt của phép Difference (hiệu) trong Inkscape là gì?",["Ctrl + +","Ctrl + -","Ctrl + *","Ctrl + ^"],1,"Difference: Ctrl + -; Union: Ctrl + +; Intersection: Ctrl + *; Exclusion: Ctrl + ^."],
+[2,"Muốn tạo một góc nhọn rõ rệt trên đường cong vẽ bằng Pen, em nên dùng loại điểm neo nào?",["Điểm neo trơn","Điểm neo góc","Điểm neo ở giữa Canvas","Không cần điểm neo"],1,"Điểm neo góc tạo góc nhọn; điểm neo trơn có hai đường chỉ hướng cùng phương nên đường cong mượt."],
+[2,"Em muốn di chuyển cả cụm hình logo gồm nhiều hình nhỏ mà vẫn tách ra sửa từng hình được. Em nên dùng lệnh nào?",["Union","Group","Difference","Export PNG Image"],1,"Group nhóm các hình để di chuyển, co dãn cùng nhau và tách lại bằng Ungroup; Union hợp thành một đối tượng duy nhất."],
+[2,"Sau khi xuất poster thành file PNG, nhận xét nào đúng?",["PNG là ảnh điểm ảnh, phóng to nhiều lần có thể vỡ hình","PNG vẫn là đồ họa vectơ, sửa từng đối tượng như trong Inkscape","PNG không mở được ngoài Inkscape","PNG tự đổi màu khi in"],0,"PNG là ảnh điểm ảnh; muốn sửa đối tượng phải mở lại tệp thiết kế trong Inkscape."],
+[3,"Cho đoạn chương trình Python sau. Kết quả in ra màn hình là gì?",["5","8","3","53"],1,"x ban đầu là 5, lệnh x = x + 3 gán lại x thành 8.","x = 5\nx = x + 3\nprint(x)"],
+[3,"Cho lệnh Python sau. Kết quả in ra màn hình là gì?",["3","2","5","3.4"],1,"% là phép chia lấy phần dư: 17 chia 5 được 3, dư 2.","print(17 % 5)"],
+[3,"Lệnh int(\"12+45\") trong Python cho kết quả nào?",["57","1245","Báo lỗi","12"],2,"int() chỉ chuyển xâu chứa một số nguyên; xâu \"12+45\" không phải số nguyên nên báo lỗi."],
+[3,"Cho đoạn chương trình Python sau. Dòng chữ nào được in ra màn hình?",["Đúng","Sai","Báo lỗi","Không in ra gì"],0,"3 > 5 là False, not False là True nên chạy nhánh if.","if not (3 > 5):\n    print('Đúng')\nelse:\n    print('Sai')"],
+[3,"Một học sinh được xét khen thưởng khi điểm trung bình từ 8 trở lên và không có môn nào dưới 5. Biểu thức điều kiện nào viết đúng ý này?",["diem >= 8 or mon_thap_nhat >= 5","diem >= 8 and mon_thap_nhat >= 5","diem > 8 and mon_thap_nhat < 5","not diem >= 8"],1,"Cả hai điều kiện phải cùng đúng nên dùng and."]
 ];
-/* Đúng – Sai: mỗi buổi 2 câu × 4 ý (đúng cấu trúc đề). [phát biểu, đúng?, giải thích] */
+/* Đúng – Sai: ngân hàng 8 câu × 4 ý cho mỗi buổi (theo SGK), mỗi lượt rút
+   ngẫu nhiên 2 câu đúng cấu trúc đề. [phát biểu, đúng?, giải thích] */
 var TF={
-1:[{t:"Câu 1. Về mạng máy tính và an toàn trên không gian mạng:",items:[
+1:[{t:"Về mạng máy tính và an toàn trên không gian mạng:",items:[
 ["Mạng LAN có phạm vi nhỏ và có chủ sở hữu.",true,"LAN phục vụ trong phạm vi hẹp (nhà, trường, công ty) và do chủ sở hữu quản lí."],
 ["Internet thuộc sở hữu của một tập đoàn công nghệ lớn.",false,"Internet là mạng toàn cầu, không của riêng ai."],
 ["Muốn dùng Internet tại nhà phải đăng kí với nhà cung cấp dịch vụ.",true,"Ví dụ Viettel, FPT, VNPT."],
 ["Email từ địa chỉ trông quen thì mở tệp đính kèm luôn an toàn.",false,"Địa chỉ có thể bị mạo danh; tệp đính kèm lạ thì không mở."]]},
-{t:"Câu 2. Về thiết bị thông minh, đơn vị lưu trữ và bản quyền:",items:[
+{t:"Về thiết bị thông minh, đơn vị lưu trữ và bản quyền:",items:[
 ["Đồng hồ treo tường chạy kim là một thiết bị thông minh.",false,"Thiết bị thông minh phải hoạt động tự chủ nhờ phần mềm điều khiển và tương tác tự động qua mạng."],
 ["Sao chép một bộ phim để bán là vi phạm quyền tài sản của tác giả.",true,"Sao chép, truyền đạt, cho thuê thuộc quyền tài sản."],
 ["1 byte = 8 bit và các đơn vị lưu trữ hơn kém nhau 1024 lần.",true,"1 KB = 1024 byte, 1 MB = 1024 KB..."],
-["Lưu trữ là bước thứ tư bắt buộc trong quá trình xử lí thông tin.",false,"Chỉ có 3 bước: tiếp nhận → xử lí → đưa ra kết quả; lưu trữ là một cách đưa ra kết quả."]]}],
-2:[{t:"Câu 1. Về đồ họa và Inkscape:",items:[
+["Lưu trữ là bước thứ tư bắt buộc trong quá trình xử lí thông tin.",false,"Chỉ có 3 bước: tiếp nhận → xử lí → đưa ra kết quả; lưu trữ là một cách đưa ra kết quả."]]},
+{t:"Về thông tin, dữ liệu và đơn vị lưu trữ:",items:[
+["Dữ liệu là thông tin đã được đưa vào máy tính.",true,"Thông tin là hiểu biết; đưa vào máy tính thì thành dữ liệu."],
+["Quá trình xử lí thông tin gồm tiếp nhận, xử lí và đưa ra kết quả.",true,"Đúng 3 bước, không có bước thứ tư riêng."],
+["1 KB = 1000 byte.",false,"1 KB = 1024 byte; các đơn vị lưu trữ hơn kém nhau 1024 lần."],
+["Lưu trữ là một cách đưa ra kết quả của quá trình xử lí thông tin.",true,"Kết quả có thể hiển thị, in ra hoặc lưu trữ lại."]]},
+{t:"Về thiết bị thông minh và thiết bị di động:",items:[
+["Máy tính bảng là một thiết bị di động thuộc nhóm PDA.",true,"PDA gồm điện thoại thông minh, máy tính bảng, chạy iOS hoặc Android."],
+["Nồi cơm điện cơ là thiết bị thông minh vì tự chuyển từ nấu sang hâm.",false,"Thiết bị thông minh phải có phần mềm điều khiển và tương tác tự động qua mạng."],
+["Thiết bị thông minh có thể tương tác tự động qua Wi-Fi hoặc Bluetooth.",true,"Đó là một đặc điểm nhận biết thiết bị thông minh."],
+["Điện thoại thông minh không cần hệ điều hành.",false,"Điện thoại thông minh có hệ điều hành như iOS, Android để chạy ứng dụng."]]},
+{t:"Về mạng máy tính và điện toán đám mây:",items:[
+["Muốn truy cập Internet tại nhà, gia đình phải đăng kí với nhà cung cấp dịch vụ.",true,"Ví dụ Viettel, FPT, VNPT."],
+["Google Docs là ví dụ của SaaS, phần mềm dịch vụ trên đám mây.",true,"SaaS là phần mềm dùng ngay qua Internet."],
+["Switch dùng để nối các mạng LAN ở các tỉnh khác nhau lại với nhau.",false,"Switch chỉ chuyển dữ liệu trong LAN; nối các LAN là việc của Router và Internet."],
+["Internet là mạng thuộc sở hữu của riêng một quốc gia.",false,"Internet là mạng toàn cầu, không của riêng ai."]]},
+{t:"Về mã độc và an toàn trên không gian mạng:",items:[
+["Trojan ẩn mình trong phần mềm tưởng như vô hại.",true,"Trojan là “nội gián” ẩn trong phần mềm tưởng vô hại."],
+["Virus là phần mềm hoàn chỉnh, tự lây qua mạng mà không cần gắn vào phần mềm khác.",false,"Đó là worm; virus là đoạn mã phải gắn với phần mềm khác."],
+["Nhân viên ngân hàng thật có thể yêu cầu khách đọc mã OTP qua điện thoại.",false,"Không bao giờ cung cấp mã OTP cho bất kì ai."],
+["Có phần mềm diệt virus rồi vẫn phải cẩn thận với liên kết và tệp đính kèm lạ.",true,"Công cụ phòng chống không thay được ý thức cảnh giác của người dùng."]]},
+{t:"Về khai thác tài nguyên Internet và bản quyền:",items:[
+["Google Translate chỉ nhập được văn bản bằng cách gõ.",false,"Còn nhập được bằng giọng nói và từ tệp."],
+["Quyền sao chép tác phẩm thuộc quyền tài sản của tác giả.",true,"Sao chép, phái sinh, truyền đạt, cho thuê là quyền tài sản."],
+["Đăng tin sai sự thật gây hại cho người khác trên mạng có thể bị xử lí theo pháp luật.",true,"Pháp luật do Nhà nước cưỡng chế, khác với đạo đức chỉ do dư luận điều chỉnh."],
+["Đã mua một cuốn sách thì được sao chép để bán lại tuỳ ý.",false,"Mua sách không mua quyền sao chép; sao chép để kinh doanh là vi phạm."]]},
+{t:"Về ứng xử trên môi trường số và bảo vệ tài khoản:",items:[
+["Dùng mật khẩu riêng cho từng tài khoản giúp giảm thiệt hại nếu một tài khoản bị lộ.",true,"Mỗi tài khoản một mật khẩu riêng, khó đoán và bật xác thực hai lớp nếu có."],
+["Chia sẻ tin chưa kiểm chứng vẫn đúng nếu tin đó có nhiều lượt thích.",false,"Lượt thích không chứng minh tin đúng; cần kiểm tra nguồn và đối chiếu nguồn chính thống."],
+["Ghi rõ nguồn khi dùng ảnh của người khác trong bài học tập là tôn trọng bản quyền.",true,"Cần nêu tên tác giả, ghi nguồn và chỉ dùng trong phạm vi được phép."],
+["Đạo đức và pháp luật giống nhau ở chỗ đều do Nhà nước cưỡng chế.",false,"Đạo đức do tự giác và dư luận điều chỉnh; pháp luật do Nhà nước cưỡng chế."]]}],
+2:[{t:"Về đồ họa và Inkscape:",items:[
 ["Đồ họa vectơ phóng to nhiều lần vẫn không bị vỡ hình.",true,"Vectơ được mô tả bằng đường nét và phương trình toán học."],
 ["Giữ phím Shift rồi nháy vào màu trên bảng màu sẽ đổi màu tô của hình.",false,"Nháy trực tiếp mới đổi màu tô; giữ Shift đổi màu vẽ (đường viền)."],
 ["Hình vẽ sau nằm ở lớp trên, che phần hình vẽ trước bị chồng lên.",true,"Thứ tự lớp theo thứ tự vẽ; có thể sắp xếp lại khi hoàn thiện."],
 ["Xuất ảnh PNG trong Inkscape bằng File/Export PNG Image (Shift+Ctrl+E).",true,"Sau đó nhấn nút Export để hoàn tất."]]},
-{t:"Câu 2. Về phép ghép và thuộc tính hình khối:",items:[
+{t:"Về phép ghép và thuộc tính hình khối:",items:[
 ["Phép Intersection chỉ giữ lại phần chung của hai hình.",true,"Phần không chung bị loại bỏ."],
 ["Phép Difference lấy phần của hình lớp trên trừ đi phần giao.",false,"Difference lấy phần lớp dưới trừ phần giao với lớp trên."],
 ["Group và Union đều hợp hai hình thành một đối tượng duy nhất không tách lại được.",false,"Group chỉ nhóm để co dãn cùng nhau, tách được bằng Ungroup; Union mới hợp thành một đối tượng."],
-["Rx, Ry của hình tròn/elip là bán kính, còn của hình chữ nhật là bán kính góc bo.",true,"Cùng tên thuộc tính nhưng ý nghĩa tuỳ loại hình."]]}],
-3:[{t:"Câu 1. Về biến và lệnh vào/ra trong Python:",items:[
+["Rx, Ry của hình tròn/elip là bán kính, còn của hình chữ nhật là bán kính góc bo.",true,"Cùng tên thuộc tính nhưng ý nghĩa tuỳ loại hình."]]},
+{t:"Về đồ họa vectơ và đồ họa điểm ảnh:",items:[
+["Ảnh điểm ảnh được tạo thành từ các điểm ảnh (pixel).",true,"Phóng to nhiều lần, các pixel lộ rõ nên ảnh bị vỡ hình."],
+["Logo cần in với nhiều kích thước nên thiết kế bằng đồ họa vectơ.",true,"Vectơ phóng to, thu nhỏ không bị vỡ hình."],
+["Canvas là thanh chứa các bảng chọn File, Edit, View.",false,"Canvas là vùng làm việc để vẽ; thanh bảng chọn là Menu bar."],
+["Nháy trực tiếp vào màu trên bảng màu để đổi màu tô của hình.",true,"Giữ Shift rồi nháy mới đổi màu vẽ (đường viền)."]]},
+{t:"Về thuộc tính hình khối:",items:[
+["W và H là chiều rộng và chiều cao của hình.",true,"Chỉnh W, H để thay đổi kích thước hình."],
+["Corners chỉnh độ nhọn của cánh sao.",false,"Corners là số đỉnh; độ nhọn của cánh sao do Spoke ratio."],
+["Rx, Ry của hình chữ nhật là bán kính góc bo.",true,"Tăng Rx, Ry thì góc chữ nhật bo tròn hơn."],
+["Muốn bo tròn góc hình chữ nhật, em chỉnh thuộc tính Corners.",false,"Bo góc chữ nhật chỉnh Rx, Ry; Corners là số đỉnh của hình sao."]]},
+{t:"Về các phép ghép đối tượng:",items:[
+["Union hợp hai hình thành một đối tượng duy nhất.",true,"Phím tắt Ctrl + +."],
+["Intersection giữ lại toàn bộ cả hai hình.",false,"Intersection chỉ giữ phần chung của hai hình."],
+["Difference lấy phần của hình lớp dưới trừ đi phần giao với hình lớp trên.",true,"Phím tắt Ctrl + -."],
+["Division chia hình lớp dưới thành các phần và các phần đều mất hết màu.",false,"Các phần sau Division vẫn giữ màu của hình gốc."]]},
+{t:"Về đối tượng đường và văn bản:",items:[
+["Đối tượng đường gồm các đoạn thẳng và đoạn cong nối nhau.",true,"Vẽ bằng công cụ Pen, kết thúc bằng Enter hoặc nháy đúp."],
+["Điểm neo góc có hai đường chỉ hướng luôn cùng phương.",false,"Hai đường chỉ hướng cùng phương là điểm neo trơn; điểm neo góc thì không."],
+["Công cụ Pen dùng để vẽ đối tượng đường.",true,"Pen tạo các điểm neo nối thành đường thẳng, đường cong."],
+["Text/Put on Path đưa văn bản chạy theo đường đã vẽ.",true,"Chọn văn bản và đường rồi dùng lệnh Put on Path."]]},
+{t:"Về hoàn thiện sản phẩm đồ họa:",items:[
+["Group giúp di chuyển, co dãn nhiều hình cùng nhau và tách lại được bằng Ungroup.",true,"Khác với Union hợp thành một đối tượng duy nhất."],
+["Xuất ảnh PNG chỉ cần mở File/Export PNG Image, không cần nhấn nút Export.",false,"Phải nhấn nút Export mới hoàn tất việc xuất ảnh."],
+["Sắp xếp thứ tự lớp giúp hình cần nhìn thấy nằm trên hình nền.",true,"Hình vẽ sau nằm ở lớp trên nên cần sắp xếp lại khi hoàn thiện."],
+["File PNG xuất ra vẫn sửa được từng đối tượng vectơ như trong Inkscape.",false,"PNG là ảnh điểm ảnh; muốn sửa đối tượng phải mở lại tệp thiết kế."]]},
+{t:"Về đường cong, văn bản và hoàn thiện sản phẩm:",items:[
+["Điểm neo góc phù hợp để tạo góc nhọn trên đường vẽ bằng Pen.",true,"Điểm neo trơn tạo đường cong mượt; điểm neo góc tạo góc nhọn."],
+["Muốn chữ chạy theo đường cong phải chọn cả văn bản và đường rồi dùng Put on Path.",true,"Lệnh Text/Put on Path đưa văn bản chạy theo đối tượng đường đã vẽ."],
+["Group hợp nhiều hình thành một đối tượng duy nhất không tách lại được.",false,"Group tách lại được bằng Ungroup; Union mới hợp thành một đối tượng duy nhất."],
+["Trước khi xuất PNG nên sắp xếp lại thứ tự lớp để hình chính không bị hình nền che.",true,"Hình vẽ sau nằm ở lớp trên nên cần sắp xếp lớp khi hoàn thiện sản phẩm."]]}],
+3:[{t:"Về biến và lệnh vào/ra trong Python:",items:[
 ["Lệnh input() trả về số nguyên nếu người dùng nhập số.",false,"input() luôn trả về xâu kí tự; muốn số nguyên phải viết int(input(...))."],
 ["Biến trong Python phải khai báo kiểu dữ liệu trước khi gán.",false,"Kiểu của biến được xác định ngay lúc gán, không khai báo trước."],
 ["Tên biến phân biệt chữ hoa và chữ thường.",true,"tuoi và Tuoi là hai biến khác nhau."],
 ["int(\"10.35\") cho kết quả là 10.",false,"int() với xâu chứa dấu chấm thập phân sẽ báo lỗi."]]},
-{t:"Câu 2. Về biểu thức lôgic và lệnh if:",items:[
+{t:"Về biểu thức lôgic và lệnh if:",items:[
 ["Phép and cho kết quả đúng khi cả hai vế cùng đúng.",true,"Chỉ cần một vế sai là and sai."],
 ["Phép or chỉ sai khi cả hai vế cùng sai.",true,"Một vế đúng là or đúng."],
 ["Sau điều kiện của lệnh if không cần dấu hai chấm nếu khối lệnh thụt lề đúng.",false,"Bắt buộc có dấu “:” sau điều kiện và khối lệnh phải thụt lề."],
-["Bài 19 dạy dùng elif để xét nhiều điều kiện liên tiếp.",false,"Bài 19 không dạy elif; nhiều điều kiện dùng if lồng nhau."]]}]
+["Bài 19 dạy dùng elif để xét nhiều điều kiện liên tiếp.",false,"Bài 19 không dạy elif; nhiều điều kiện dùng if lồng nhau."]]},
+{t:"Về ngôn ngữ lập trình và Python:",items:[
+["Python ra đời năm 1991, do Guido van Rossum tạo ra.",true,"Python là ngôn ngữ bậc cao, mã nguồn mở."],
+["Ngôn ngữ lập trình bậc cao không cần chương trình dịch.",false,"Câu lệnh gần ngôn ngữ tự nhiên nên phải dịch thì máy mới thực hiện được."],
+["Chế độ gõ lệnh trực tiếp thực hiện lệnh ngay sau khi gõ, có dấu nhắc >>>.",true,"Khác với chế độ soạn thảo lưu chương trình thành tệp."],
+["Chương trình soạn thảo trong Python chạy bằng phím F5.",true,"Soạn thảo bằng File/New, chạy bằng F5."]]},
+{t:"Về biến và quy tắc đặt tên biến:",items:[
+["Tên biến có thể bắt đầu bằng chữ số.",false,"Tên biến gồm chữ cái, chữ số, gạch dưới nhưng không bắt đầu bằng số."],
+["tuoi và Tuoi là hai biến khác nhau trong Python.",true,"Tên biến phân biệt chữ hoa và chữ thường."],
+["Không được đặt tên biến trùng từ khoá như for, if.",true,"Từ khoá dành riêng cho ngôn ngữ, không dùng làm tên biến."],
+["Biến phải khai báo kiểu dữ liệu trước khi gán giá trị.",false,"Kiểu của biến được xác định ngay lúc gán."]]},
+{t:"Về lệnh gán và thứ tự phép toán:",items:[
+["Phép luỹ thừa ** được thực hiện trước phép nhân.",true,"Thứ tự: ** rồi *, /, //, % rồi +, -."],
+["7 // 2 cho kết quả là 3.5.",false,"// là chia lấy phần nguyên nên 7 // 2 = 3."],
+["7 % 2 cho kết quả là 1.",true,"% là chia lấy phần dư: 7 chia 2 dư 1."],
+["Lệnh gán x = x + 1 làm tăng giá trị của x thêm 1.",true,"Vế phải tính theo giá trị cũ của x rồi gán lại cho x."]]},
+{t:"Về lệnh vào/ra và kiểu dữ liệu:",items:[
+["Lệnh input() luôn trả về xâu kí tự.",true,"Dù người dùng nhập số, kết quả vẫn là xâu."],
+["int(input()) dùng để nhập một số nguyên từ bàn phím.",true,"int() chuyển xâu nhập vào thành số nguyên."],
+["Lệnh print() chỉ in được một giá trị duy nhất.",false,"print() in được nhiều giá trị, cách nhau bởi dấu phẩy."],
+["float(\"2.5\") chuyển xâu thành số thực 2.5.",true,"float() chuyển xâu chứa số thập phân thành số thực."]]},
+{t:"Về biểu thức lôgic và câu lệnh rẽ nhánh:",items:[
+["Biểu thức lôgic chỉ nhận giá trị True hoặc False.",true,"Đó là hai giá trị của kiểu bool."],
+["not True cho kết quả là True.",false,"not đảo ngược giá trị: not True là False."],
+["Khối lệnh của lệnh if phải thụt lề so với dòng if.",true,"Sau điều kiện có dấu hai chấm và khối lệnh thụt lề (1 tab hoặc 4 dấu cách)."],
+["Dấu = dùng để so sánh hai giá trị có bằng nhau hay không.",false,"Dấu = là lệnh gán; so sánh bằng phải viết ==."]]},
+{t:"Về lệnh gán, phép toán và rẽ nhánh:",items:[
+["Lệnh x = x + 1 dùng giá trị cũ của x để tính rồi gán lại cho x.",true,"Vế phải được tính trước, kết quả mới gán cho biến ở vế trái."],
+["17 % 5 cho kết quả là 3.",false,"% là chia lấy phần dư: 17 chia 5 được 3, dư 2."],
+["not (3 > 5) cho kết quả là True.",true,"3 > 5 là False; not đảo ngược thành True."],
+["Khối lệnh của if có thể viết thẳng hàng với dòng if nếu đã có dấu hai chấm.",false,"Sau dấu hai chấm, khối lệnh của if bắt buộc thụt lề."]]}]
 };
-/* Điền khuyết: [câu có ___ , đáp án] + từ gây nhiễu */
+/* Điền khuyết: mỗi buổi 3 bộ × 5 chỗ trống, mỗi lượt rút ngẫu nhiên 1 bộ.
+   [câu có ___ , đáp án] + từ gây nhiễu */
 var FILL={
-1:{items:[
+1:[{items:[
 ["Quá trình xử lí thông tin của máy tính gồm 3 bước: tiếp nhận → ___ → đưa ra kết quả.","xử lí"],
 ["1 byte = ___ bit.","8"],
 ["Mạng ___ có phạm vi nhỏ và có chủ sở hữu.","LAN"],
 ["Không bao giờ cung cấp mã ___ cho người lạ, kể cả người tự xưng là nhân viên ngân hàng.","OTP"],
 ["Trong Google Translate, ngôn ngữ ___ là ngôn ngữ đầu vào cần dịch, nằm ở khung bên trái.","nguồn"]],
 distract:["lưu trữ","1000","WAN","mật khẩu","đích"]},
-2:{items:[
+{items:[
+["Thông tin đã đưa vào máy tính để lưu trữ, xử lí gọi là ___.","dữ liệu"],
+["Mạng kết nối các thiết bị trên phạm vi toàn cầu là ___.","Internet"],
+["Mã độc là phần mềm hoàn chỉnh, tự lây lan qua mạng, gọi là ___.","worm"],
+["Trang ___ là kho học liệu mở có học liệu số và sách giáo khoa.","igiaoduc.vn"],
+["Quyền đặt tên, công bố tác phẩm thuộc quyền ___ của tác giả.","nhân thân"]],
+distract:["phần mềm","WAN","virus","Google Translate","tài sản"]},
+{items:[
+["Thiết bị thông minh hoạt động tự chủ nhờ ___ điều khiển.","phần mềm"],
+["Thuê nền tảng đám mây để triển khai ứng dụng thuộc mô hình ___.","PaaS"],
+["Trước khi chia sẻ tin trên mạng, em cần kiểm tra ___ của tin.","nguồn"],
+["Google Translate nhập được bằng gõ, giọng nói hoặc từ ___.","tệp"],
+["Sao chép tác phẩm để kinh doanh xâm phạm quyền ___ của tác giả.","tài sản"]],
+distract:["phần cứng","SaaS","lượt thích","ảnh nền","nhân thân"]}],
+2:[{items:[
 ["Đồ họa ___ được mô tả bằng đường nét và phương trình toán học nên phóng to không vỡ hình.","vectơ"],
 ["Giữ phím ___ rồi nháy vào màu trên bảng màu để đổi màu vẽ (đường viền).","Shift"],
 ["Phép ghép ___ (Ctrl+*) chỉ giữ lại phần chung của hai hình.","Intersection"],
 ["Hoàn thiện sản phẩm xong, xuất ra file ảnh ___ bằng File/Export PNG Image.","PNG"],
 ["Điểm neo ___ có hai đường chỉ hướng cùng phương, dùng để tạo đường cong mượt.","trơn"]],
 distract:["điểm ảnh","Ctrl","Union","JPG","góc"]},
-3:{items:[
+{items:[
+["Ảnh tạo thành từ các điểm ảnh (pixel) gọi là đồ họa ___.","điểm ảnh"],
+["Phép ___ (Ctrl + +) hợp hai hình thành một đối tượng duy nhất.","Union"],
+["Công cụ ___ dùng để vẽ đối tượng đường trong Inkscape.","Pen"],
+["Vùng nền trắng để vẽ và sắp xếp hình trong Inkscape gọi là ___.","Canvas"],
+["Tách một nhóm hình đã Group bằng lệnh ___.","Ungroup"]],
+distract:["vectơ","Difference","Text","thanh bảng chọn","Export"]},
+{items:[
+["Số đỉnh của hình sao được chỉnh bằng thuộc tính ___.","Corners"],
+["Phép ___ loại bỏ phần giao, giữ các phần không giao nhau của hai hình.","Exclusion"],
+["Điểm neo ___ dùng để tạo góc nhọn trên đường vẽ.","góc"],
+["Nhóm nhiều hình để di chuyển cùng nhau bằng lệnh ___.","Group"],
+["File PNG là ảnh ___ nên phóng to nhiều lần có thể vỡ hình.","điểm ảnh"]],
+distract:["Spoke ratio","Intersection","trơn","Union","vectơ"]}],
+3:[{items:[
 ["Lệnh input() luôn trả về ___ kí tự, dù người dùng nhập số.","xâu"],
 ["Muốn nhập số nguyên từ bàn phím, viết ___(input(...)).","int"],
 ["Sau điều kiện của lệnh if bắt buộc có dấu ___ và khối lệnh phải thụt lề."," : "],
 ["Phép ___ cho kết quả đúng khi cả hai vế cùng đúng.","and"],
 ["Tên biến không được bắt đầu bằng ___ và không được trùng từ khoá.","chữ số"]],
-distract:["số nguyên","float"," ; ","or","gạch dưới"]}
+distract:["số nguyên","float"," ; ","or","gạch dưới"]},
+{items:[
+["Dấu nhắc ___ xuất hiện ở chế độ gõ lệnh trực tiếp của Python.",">>>"],
+["Muốn nhập số thực từ bàn phím, viết ___(input(...)).","float"],
+["Phép chia lấy phần dư trong Python là ___.","%"],
+["So sánh hai giá trị bằng nhau trong Python dùng dấu ___.","=="],
+["Phép ___ đảo ngược giá trị lôgic: đúng thành sai, sai thành đúng.","not"]],
+distract:["F5","int","//","=","and"]},
+{items:[
+["Ngôn ngữ lập trình bậc cao cần ___ dịch để máy tính thực hiện.","chương trình"],
+["Tên biến không được trùng với ___ của Python.","từ khoá"],
+["Phép ___ là chia lấy phần nguyên trong Python.","//"],
+["Phép or chỉ sai khi cả hai vế cùng ___.","sai"],
+["Khối lệnh của lệnh if phải ___ so với dòng if.","thụt lề"]],
+distract:["máy in","chữ số","%","đúng","viết hoa"]}]
 };
-/* Kéo thả ghép cặp: [vế trái, vế phải] */
+/* Kéo thả ghép cặp: mỗi buổi 3 bộ, mỗi lượt rút ngẫu nhiên 1 bộ. [vế trái, vế phải] */
 var MATCH={
-1:{title:"Ghép mã độc, công nghệ với mô tả đúng",pairs:[
+1:[{title:"Ghép mã độc, công nghệ với mô tả đúng",pairs:[
 ["Virus","Đoạn mã độc, phải gắn với phần mềm khác mới hoạt động"],
 ["Worm","Phần mềm hoàn chỉnh, tự lây lan qua mạng"],
 ["Trojan","“Nội gián” ẩn trong phần mềm tưởng như vô hại"],
 ["IoT","Kết nối thiết bị thông minh để thu thập, xử lí dữ liệu tự động"],
 ["SaaS","Phần mềm dịch vụ trên đám mây, ví dụ Google Docs"],
 ["Router","Thiết bị nối các mạng LAN với nhau"]]},
-2:{title:"Ghép phép ghép trong Inkscape với phím tắt",pairs:[
+{title:"Ghép khái niệm với mô tả đúng",pairs:[
+["PDA","Thiết bị di động nhỏ gọn như điện thoại thông minh, máy tính bảng"],
+["Thanh trạng thái","Hiển thị giờ, mức pin và tình trạng sóng trên điện thoại"],
+["Google Translate","Phần mềm dịch, nhập bằng gõ, giọng nói hoặc từ tệp"],
+["igiaoduc.vn","Kho học liệu mở có học liệu số và sách giáo khoa"],
+["Quyền nhân thân","Đặt tên, công bố, bảo vệ toàn vẹn tác phẩm"],
+["Quyền tài sản","Sao chép, phái sinh, truyền đạt, cho thuê tác phẩm"]]},
+{title:"Ghép dịch vụ đám mây và an toàn số với mô tả đúng",pairs:[
+["SaaS","Phần mềm dùng ngay qua Internet, ví dụ Google Docs"],
+["PaaS","Nền tảng để phát triển, triển khai ứng dụng"],
+["IaaS","Hạ tầng máy chủ ảo, lưu trữ thuê trên đám mây"],
+["Mã OTP","Mã xác thực một lần, không cung cấp cho người lạ"],
+["Tin giả","Thông tin sai lệch cần kiểm chứng nguồn trước khi chia sẻ"],
+["Xác thực hai lớp","Thêm một lớp xác minh ngoài mật khẩu để bảo vệ tài khoản"]]}],
+2:[{title:"Ghép phép ghép trong Inkscape với phím tắt",pairs:[
 ["Union (Hợp)","Ctrl + +"],["Difference (Hiệu)","Ctrl + -"],
 ["Intersection (Giao)","Ctrl + *"],["Exclusion (Loại trừ)","Ctrl + ^"],
 ["Division (Chia)","Ctrl + /"],["Cut Path (Cắt đường)","Ctrl + Alt + /"]]},
-3:{title:"Ghép tên trong Python với ý nghĩa",pairs:[
+{title:"Ghép thuộc tính, công cụ với ý nghĩa",pairs:[
+["W, H","Chiều rộng và chiều cao của hình"],
+["Rx, Ry","Bán kính góc bo (chữ nhật) hoặc bán kính (tròn, elip)"],
+["Corners","Số đỉnh của hình sao"],
+["Spoke ratio","Độ nhọn của cánh sao"],
+["Pen","Công cụ vẽ đối tượng đường"],
+["Put on Path","Đưa văn bản chạy theo đường đã vẽ"]]},
+{title:"Ghép thao tác Inkscape với kết quả đúng",pairs:[
+["Nháy trực tiếp vào màu","Đổi màu tô của hình"],
+["Giữ Shift rồi nháy vào màu","Đổi màu vẽ (đường viền)"],
+["Group","Nhóm hình để di chuyển cùng nhau, tách lại bằng Ungroup"],
+["Union","Hợp các hình thành một đối tượng duy nhất"],
+["Điểm neo trơn","Hai đường chỉ hướng cùng phương, đường cong mượt"],
+["Điểm neo góc","Tạo góc nhọn trên đường vẽ"]]}],
+3:[{title:"Ghép tên trong Python với ý nghĩa",pairs:[
 ["int","Kiểu số nguyên"],["float","Kiểu số thực"],["str","Kiểu xâu kí tự"],
 ["bool","Kiểu lôgic: True / False"],["print()","Đưa dữ liệu ra màn hình"],
-["input()","Nhập dữ liệu từ bàn phím, trả về xâu"]]}
+["input()","Nhập dữ liệu từ bàn phím, trả về xâu"]]},
+{title:"Ghép toán tử trong Python với ý nghĩa",pairs:[
+["**","Luỹ thừa, thực hiện trước phép nhân"],
+["//","Chia lấy phần nguyên"],
+["%","Chia lấy phần dư"],
+["==","So sánh hai giá trị bằng nhau"],
+["and","Đúng khi cả hai vế cùng đúng"],
+["not","Đảo ngược giá trị lôgic"]]},
+{title:"Ghép biểu thức Python với kết quả đúng",pairs:[
+["7 // 2","3"],
+["7 % 2","1"],
+["2 ** 3","8"],
+["not True","False (đảo ngược của True)"],
+["3 > 5","False"],
+["5 == 5","True"]]}]
 };
-/* Kéo thả sắp xếp thứ tự */
+/* Kéo thả sắp xếp thứ tự: mỗi buổi 3 bộ, mỗi lượt rút ngẫu nhiên 1 bộ */
 var ORDER={
-1:{title:"Sắp xếp đúng quá trình xử lí thông tin của máy tính",
+1:[{title:"Sắp xếp đúng quá trình xử lí thông tin của máy tính",
 items:["Tiếp nhận dữ liệu","Xử lí dữ liệu","Đưa ra kết quả"]},
-2:{title:"Sắp xếp đúng quy trình làm một sản phẩm đồ họa (logo, poster...)",
+{title:"Sắp xếp các đơn vị lưu trữ từ nhỏ đến lớn",
+items:["bit","byte","KB","MB","GB"]},
+{title:"Sắp xếp đúng các bước kiểm chứng một tin trên mạng trước khi chia sẻ",
+items:["Đọc kĩ nội dung và xác định nguồn đăng tin","Đối chiếu với nguồn chính thống","Đánh giá độ tin cậy của thông tin","Chỉ chia sẻ khi đã xác nhận tin đúng"]}],
+2:[{title:"Sắp xếp đúng quy trình làm một sản phẩm đồ họa (logo, poster...)",
 items:["Chia nhóm các đối tượng cần vẽ","Vẽ các đối tượng đồ họa","Sắp xếp thứ tự các lớp","Xuất ra file ảnh PNG"]},
-3:{title:"Sắp xếp thứ tự thực hiện các phép toán trong Python (trước → sau)",
-items:["Luỹ thừa **","Nhân, chia: *, /, //, %","Cộng, trừ: +, -"]}
+{title:"Sắp xếp đúng các bước xuất ảnh PNG trong Inkscape",
+items:["Chọn File/Export PNG Image (Shift + Ctrl + E)","Chọn vùng xuất và tên tệp ảnh","Nhấn nút Export","Mở tệp PNG để kiểm tra kết quả"]},
+{title:"Sắp xếp đúng các bước tạo chữ chạy theo đường cong trong Inkscape",
+items:["Vẽ đối tượng đường bằng công cụ Pen","Nhập dòng văn bản","Chọn cả văn bản và đối tượng đường","Dùng lệnh Text/Put on Path"]}],
+3:[{title:"Sắp xếp thứ tự thực hiện các phép toán trong Python (trước → sau)",
+items:["Luỹ thừa **","Nhân, chia: *, /, //, %","Cộng, trừ: +, -"]},
+{title:"Sắp xếp đúng các bước viết và chạy chương trình ở chế độ soạn thảo",
+items:["Mở cửa sổ soạn thảo bằng File/New","Gõ chương trình","Lưu chương trình thành tệp","Nhấn F5 để chạy chương trình"]},
+{title:"Sắp xếp đúng trình tự thực hiện của lệnh if trong Python",
+items:["Tính giá trị biểu thức điều kiện","Kiểm tra điều kiện đúng hay sai","Thực hiện khối lệnh tương ứng","Tiếp tục các lệnh sau cấu trúc if"]}]
 };
 /* Tự luận: gợi ý dàn ý theo dạng bài thi */
 var ESSAY=[
@@ -502,6 +813,8 @@ var ESSAY=[
 {q:"Trình bày các bước làm một poster trong Inkscape và giải thích vì sao chọn đồ họa vectơ.",
  o:"Các bước: chia nhóm đối tượng (nền, chữ, hình minh hoạ) → vẽ nền và hình khối, tô màu → thêm văn bản (Text, có thể Put on Path) → dùng phép ghép (Union, Difference...) tạo hình → sắp xếp thứ tự lớp → xuất PNG (Shift+Ctrl+E). Chọn vectơ vì in được nhiều kích thước mà không vỡ hình."}
 ];
+/* Buổi học của 3 câu tự luận có sẵn (câu tự luận giáo viên thêm sẽ nối tiếp) */
+var ESSAY_SESSION=[2,3,2];
 var EXAMTYPES=[
 {t:"Trắc nghiệm nhiều lựa chọn",s:"20 câu · 5,0 điểm",items:[
 "Nhớ khái niệm và phân biệt: 3 bước xử lí thông tin; LAN và Internet; virus, worm, trojan; quyền nhân thân và quyền tài sản; đồ họa vectơ và điểm ảnh.",
@@ -555,18 +868,24 @@ function cleanDraft(key,d){
   sid=+m[1]; type=m[2]; }
  var out={sid:sid,type:type,open:!!d.open,ts:cleanCount(d.ts)};
  if(type==="mc"||type==="mixed"){
-  if(!Array.isArray(d.qids)||!d.qids.length||d.qids.length>14)return null;
+  if(!Array.isArray(d.qids)||!d.qids.length||d.qids.length>20)return null;
   var seen={};
   for(var i=0;i<d.qids.length;i++){ var q=d.qids[i];
-   if(typeof q!=="number"||q%1!==0||q<0||q>=MC.length||seen[q])return null; seen[q]=true; }
+   if(typeof q!=="number"||q%1!==0||q<0||q>=10000||seen[q])return null; seen[q]=true; }
   out.qids=d.qids.slice();
   out.i=Math.min(cleanCount(d.i),out.qids.length-1);
   out.score=Math.min(cleanCount(d.score),out.qids.length);
   out.opts=isPermutation(d.opts,4)?d.opts.slice():null;
   out.chosen=(typeof d.chosen==="number"&&d.chosen>=0&&d.chosen<4)?d.chosen:null;
  }else if(type==="tf"){
-  out.round=Math.min(cleanCount(d.round),TF[sid].length-1);
-  var n=TF[sid][out.round].items.length;
+  /* rounds: 2 câu Đúng – Sai được rút cho lượt này; bản lưu cũ không có
+     trường này thì hiểu là 2 câu đầu như trước. */
+  out.rounds=(Array.isArray(d.rounds)&&d.rounds.length===2&&
+    d.rounds[0]!==d.rounds[1]&&d.rounds.every(function(r){
+     return typeof r==="number"&&r%1===0&&r>=0&&r<1000;}))?
+    d.rounds.slice():[0,1];
+  out.round=Math.min(cleanCount(d.round),out.rounds.length-1);
+  var n=(TF[sid][out.rounds[out.round]]||TF[sid][0]).items.length;
   out.picks=[];
   for(var j=0;j<n;j++)out.picks.push(Array.isArray(d.picks)&&
     (d.picks[j]===true||d.picks[j]===false)?d.picks[j]:null);
@@ -575,19 +894,28 @@ function cleanDraft(key,d){
   out.totalItems=Math.min(cleanCount(d.totalItems),8);
   out.totalPoints=Math.min(Math.max(Number(d.totalPoints)||0,0),2);
  }else if(type==="fill"){
-  var allowed=FILL[sid].items.map(function(x){return x[1];}).concat(FILL[sid].distract);
+  out.set=(typeof d.set==="number"&&d.set%1===0&&d.set>=0&&
+    d.set<1000)?d.set:0;
+  var fillSet=FILL[sid][out.set]||FILL[sid][0];
+  var allowed=fillSet.items.map(function(x){return x[1];})
+    .concat(fillSet.distract);
   out.words=(Array.isArray(d.words)&&d.words.length===allowed.length&&
     allowed.every(function(w){return d.words.indexOf(w)>-1;}))?d.words.slice():allowed.slice();
   out.answers=[]; var used={};
-  for(var k=0;k<FILL[sid].items.length;k++){ var a=Array.isArray(d.answers)?d.answers[k]:null;
+  for(var k=0;k<fillSet.items.length;k++){ var a=Array.isArray(d.answers)?d.answers[k]:null;
    if(typeof a==="string"&&allowed.indexOf(a)>-1&&!used[a]){out.answers.push(a);used[a]=true;}
    else out.answers.push(null); }
   out.checked=!!d.checked&&out.answers.every(Boolean);
  }else if(type==="drag"){
-  var np=MATCH[sid].pairs.length, no=ORDER[sid].items.length;
+  out.matchSet=(typeof d.matchSet==="number"&&d.matchSet%1===0&&
+    d.matchSet>=0&&d.matchSet<1000)?d.matchSet:0;
+  out.orderSet=(typeof d.orderSet==="number"&&d.orderSet%1===0&&
+    d.orderSet>=0&&d.orderSet<1000)?d.orderSet:0;
+  var np=(MATCH[sid][out.matchSet]||MATCH[sid][0]).pairs.length,
+      no=(ORDER[sid][out.orderSet]||ORDER[sid][0]).items.length;
   out.stage=d.stage===2?2:1;
-  out.left=isPermutation(d.left,np)?d.left.slice():MATCH[sid].pairs.map(function(_,x){return x;});
-  out.right=isPermutation(d.right,np)?d.right.slice():MATCH[sid].pairs.map(function(_,x){return x;});
+  out.left=isPermutation(d.left,np)?d.left.slice():(MATCH[sid][out.matchSet]||MATCH[sid][0]).pairs.map(function(_,x){return x;});
+  out.right=isPermutation(d.right,np)?d.right.slice():(MATCH[sid][out.matchSet]||MATCH[sid][0]).pairs.map(function(_,x){return x;});
   out.matched=[]; var mseen={};
   if(Array.isArray(d.matched))d.matched.forEach(function(v){
    if(typeof v==="number"&&v%1===0&&v>=0&&v<np&&!mseen[v]){mseen[v]=true;out.matched.push(v);} });
@@ -613,7 +941,7 @@ function loadState(){
   if(p.done&&typeof p.done==="object")Object.keys(p.done).forEach(function(k){
    if(/^[123]-(mc|tf|fill|drag)$/.test(k)&&p.done[k])s.done[k]=true;});
   if(p.essay&&typeof p.essay==="object")Object.keys(p.essay).forEach(function(k){
-   if(/^[0-2]$/.test(k)&&p.essay[k])s.essay[k]=true;});
+   if(/^\d+$/.test(k)&&p.essay[k])s.essay[k]=true;});
   s.sound=p.sound!==false;
   s.theme=(p.theme==="light"||p.theme==="dark")?p.theme:null;
   if(p.drafts&&typeof p.drafts==="object")Object.keys(p.drafts).forEach(function(k){
@@ -631,7 +959,8 @@ document.addEventListener("visibilitychange",function(){
  if(document.visibilityState==="hidden")saveState();});
 /* ----- bài đang làm dở ----- */
 function draftKey(sid,type){return type==="mixed"?"mixed":sid+"-"+type;}
-function getDraft(sid,type){return state.drafts[draftKey(sid,type)]||null;}
+function getDraft(sid,type){var d=state.drafts[draftKey(sid,type)]||null;
+ return d&&draftFitsBank(d)?d:null;}
 function setDraft(sid,type,data){
  data.sid=sid; data.type=type; data.open=true; data.ts=Date.now();
  state.drafts[draftKey(sid,type)]=data; saveState(); }
@@ -642,19 +971,21 @@ function pauseOpenDrafts(){ var changed=false;
  if(changed)saveState(); }
 function latestDraft(){ var best=null;
  Object.keys(state.drafts).forEach(function(k){ var d=state.drafts[k];
-  if(!best||d.ts>best.ts)best=d; }); return best; }
+  if(draftFitsBank(d)&&(!best||d.ts>best.ts))best=d; }); return best; }
 function openDraft(){ var found=null;
  Object.keys(state.drafts).forEach(function(k){
-  if(state.drafts[k].open)found=state.drafts[k]; }); return found; }
+  if(state.drafts[k].open&&draftFitsBank(state.drafts[k]))found=state.drafts[k]; });
+ return found; }
 function draftLabel(d){
  if(d.type==="mixed")return "Kiểm tra nhanh 10 câu · đang ở câu "+(d.i+1)+"/"+d.qids.length;
  if(d.type==="mc")return "Trắc nghiệm buổi "+d.sid+" · đang ở câu "+(d.i+1)+"/"+d.qids.length;
- if(d.type==="tf")return "Đúng – Sai buổi "+d.sid+" · câu "+(d.round+1)+"/"+TF[d.sid].length+
+ if(d.type==="tf")return "Đúng – Sai buổi "+d.sid+" · câu "+(d.round+1)+"/"+
+   (d.rounds?d.rounds.length:2)+
    ", đã chọn "+d.picks.filter(function(p){return p!==null;}).length+"/4 ý";
  if(d.type==="fill")return "Điền khuyết buổi "+d.sid+" · đã điền "+
    d.answers.filter(Boolean).length+"/"+d.answers.length+" chỗ trống";
  return "Kéo thả buổi "+d.sid+" · "+(d.stage===2?"vòng 2: sắp xếp thứ tự":
-   "đã ghép "+d.matched.length+"/"+MATCH[d.sid].pairs.length+" cặp");
+   "đã ghép "+d.matched.length+"/"+(MATCH[d.sid][d.matchSet||0]||MATCH[d.sid][0]).pairs.length+" cặp");
 }
 var app=document.getElementById("app");
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
@@ -769,7 +1100,7 @@ function showHome(){
   '<button class="btn acc" data-session="'+s.id+'">'+ICON.play+(d===0?"Bắt đầu buổi "+s.id:d===4?"Ôn lại buổi "+s.id:"Tiếp tục buổi "+s.id+" ("+d+"/4)")+'</button></article>';
  });
  h+='</div>';
- h+='<h2 class="sec">Thử thách cuối</h2><p class="secsub">Sau khi xong 3 buổi, làm 10 câu trộn ngẫu nhiên từ cả 30 câu để kiểm tra tốc độ và độ chắc.'+
+ h+='<h2 class="sec">Thử thách cuối</h2><p class="secsub">Sau khi xong 3 buổi, làm 10 câu trộn ngẫu nhiên từ ngân hàng '+MC.length+' câu để kiểm tra tốc độ và độ chắc. Mỗi lượt một bộ câu khác nhau.'+
  (state.best.mixed!=null?' Điểm cao nhất của em: <b>'+state.best.mixed+'%</b>.':'')+'</p>'+
  '<button class="btn" id="mixBtn" style="width:100%">'+ICON.mix+' Kiểm tra nhanh 10 câu hỗn hợp</button>';
  h+='<h2 class="sec">Ôn theo dạng bài thi</h2><p class="secsub">Biết đề hỏi gì thì ôn đúng cái đó, không học lan man.</p><div class="grid3">';
@@ -783,7 +1114,8 @@ function showHome(){
  h+='<div class="savebox"><div><b>Tiến độ tự động lưu trên máy này</b>'+
  '<span>XP, chuỗi đúng, điểm cao nhất, các buổi đã hoàn thành, bài đang làm dở, cài đặt âm thanh và lựa chọn giao diện sáng/tối còn nguyên khi mở lại trang trên cùng máy, cùng trình duyệt.</span></div>'+
  '<button class="btn ghost" id="resetBtn">Làm lại từ đầu</button></div>';
- h+='<footer>Ôn tập KTCK1 · Tin học 10 · Năm học 2026–2027</footer>';
+ h+='<footer>Ôn tập KTCK1 · Tin học 10 · Năm học 2026–2027<br>'+
+ '<button class="adminlink" id="adminBtn">Giáo viên · Quản trị đề &amp; câu hỏi</button></footer>';
  app.innerHTML=h; window.scrollTo(0,0);
  var resumeBtn=document.getElementById("resumeBtn");
  if(resumeBtn)resumeBtn.onclick=function(){sClick();resumeDraft(latestDraft());};
@@ -793,6 +1125,7 @@ function showHome(){
  app.querySelectorAll("[data-session]").forEach(function(b){
   b.onclick=function(){sClick();showSession(+b.getAttribute("data-session"));};});
  document.getElementById("mixBtn").onclick=function(){sClick();startMixed();};
+ document.getElementById("adminBtn").onclick=function(){sClick();showAdmin();};
  var resetBtn=document.getElementById("resetBtn"),resetArmed=false,resetTimer=null;
  resetBtn.onclick=function(){
   if(!resetArmed){resetArmed=true;resetBtn.textContent="Bấm lần nữa để xoá hết tiến độ";
@@ -805,10 +1138,11 @@ function showHome(){
 }
 /* ================= BUỔI HỌC ================= */
 var ACTS=[
- {type:"mc",icon:"mc",t:"Trắc nghiệm",d:function(s){return s===1?"14 câu (câu 1–14)":s===2?"8 câu (câu 15–22)":"8 câu (câu 23–30)";}},
- {type:"tf",icon:"tf",t:"Đúng – Sai",d:function(){return "2 câu × 4 ý, chấm điểm như đề thật";}},
- {type:"fill",icon:"fill",t:"Điền khuyết",d:function(){return "5 chỗ trống, chọn từ trong ngân hàng từ";}},
- {type:"drag",icon:"drag",t:"Kéo thả",d:function(){return "Ghép cặp đúng + sắp xếp thứ tự";}}
+ {type:"mc",icon:"mc",t:"Trắc nghiệm",d:function(s){var n=MC.filter(function(q){return q[0]===s;}).length;
+   return (s===1?"20":"12")+" câu ngẫu nhiên từ ngân hàng "+n+" câu";}},
+ {type:"tf",icon:"tf",t:"Đúng – Sai",d:function(s){return "Mỗi lượt 2 câu × 4 ý rút từ ngân hàng "+TF[s].length+" câu, chấm như đề thật";}},
+ {type:"fill",icon:"fill",t:"Điền khuyết",d:function(s){return "Ngân hàng "+FILL[s].length+" bộ, đổi bộ mỗi lượt";}},
+ {type:"drag",icon:"drag",t:"Kéo thả",d:function(s){return "Ghép cặp + sắp xếp, ngân hàng "+MATCH[s].length+" bộ ghép và "+ORDER[s].length+" bộ sắp xếp";}}
 ];
 function showSession(sid){
  pauseOpenDrafts();
@@ -827,9 +1161,9 @@ function showSession(sid){
   '<span class="st"><span class="badge">'+(dn?ICON.check:"")+'</span><br>'+
   (state.best[k]!=null?state.best[k]+"%":"Chưa làm")+'</span></button>'; });
  h+='</div>';
- if(sid===2||sid===3){
+ if(ESSAY_SESSION.indexOf(sid)>-1){
   h+='<h2 class="sec">3 · Tự luận</h2><p class="secsub">Tự nói hoặc viết ra giấy trước, rồi mới mở dàn ý để đối chiếu.</p>';
-  var list=sid===2?[0,2]:[1];
+  var list=ESSAY.map(function(_,i){return i;}).filter(function(i){return ESSAY_SESSION[i]===sid;});
   list.forEach(function(ei,i){ var e=ESSAY[ei];
    h+='<div class="card essay"><h3>Câu tự luận '+(i+1)+'</h3><p style="margin:0;line-height:1.65">'+esc(e.q)+'</p>'+
    '<div class="outline"><b>Dàn ý:</b> '+esc(e.o)+'</div>'+
@@ -849,7 +1183,10 @@ function showSession(sid){
 }
 function startActivity(sid,type){
  var d=getDraft(sid,type);
- if(type==="mc")runMC(sid,MC.filter(function(q){return q[0]===sid;}),"mc",false,d);
+ if(type==="mc"){
+  var ids=[]; MC.forEach(function(q,idx){if(q[0]===sid)ids.push(idx);});
+  runMC(sid,d&&d.qids?d.qids:shuffle(ids).slice(0,sid===1?20:12),"mc",false,d);
+ }
  else if(type==="tf")runTF(sid,d);
  else if(type==="fill")runFill(sid,d);
  else if(type==="drag")runDrag(sid,d);
@@ -869,8 +1206,8 @@ function bindBack(sid,type){document.getElementById("bk").onclick=function(){sCl
 function setProg(i,total){ var b=document.getElementById("aprogBar"),c=document.getElementById("aprogCnt");
  if(b)b.style.width=Math.round(i/total*100)+"%"; if(c)c.textContent=i+"/"+total; }
 /* ================= TRẮC NGHIỆM ================= */
-function runMC(sid,qs,type,mixed,resume){
- var qids=qs.map(function(q){return MC.indexOf(q);});
+function runMC(sid,qids,type,mixed,resume){
+ var qs=qids.map(function(id){return MC[id];});
  var i=0,score=0,optsOrder=null,chosen=null;
  if(resume&&resume.qids&&resume.qids.join(",")===qids.join(",")){
   i=resume.i; score=resume.score; optsOrder=resume.opts; chosen=resume.chosen; }
@@ -922,11 +1259,11 @@ function runMC(sid,qs,type,mixed,resume){
 }
 function startMixed(resume){
  if(resume&&resume.qids&&resume.qids.length)
-  runMC(1,resume.qids.map(function(id){return MC[id];}),"mc",true,resume);
+  runMC(1,resume.qids,"mc",true,resume);
  else{ var d=getDraft(1,"mixed");
   if(d&&d.qids&&d.qids.length)
-   runMC(1,d.qids.map(function(id){return MC[id];}),"mc",true,d);
-  else runMC(1,shuffle(MC).slice(0,10),"mc",true,null); }
+   runMC(1,d.qids,"mc",true,d);
+  else runMC(1,shuffle(MC.map(function(_,i){return i;})).slice(0,10),"mc",true,null); }
 }
 function finishMixed(score,total){
  var pct=Math.round(score/total*100);
@@ -946,16 +1283,19 @@ function finishMixed(score,total){
 }
 /* ================= ĐÚNG – SAI ================= */
 function runTF(sid,resume){
- var sets=TF[sid], round=0, picks=null, checked=false,
+ var sets=TF[sid], rounds, round=0, picks=null, checked=false,
      totalCorrect=0, totalItems=0, totalPoints=0;
  var BAREM=[0,0.1,0.25,0.5,1.0];
- if(resume){ round=resume.round; picks=resume.picks.slice(); checked=resume.checked;
+ if(resume){ rounds=(resume.rounds||[0,1]).slice();
+  round=resume.round; picks=resume.picks.slice(); checked=resume.checked;
   totalCorrect=resume.totalCorrect; totalItems=resume.totalItems;
   totalPoints=resume.totalPoints; }
- function persist(){ setDraft(sid,"tf",{round:round,picks:picks,checked:checked,
-  totalCorrect:totalCorrect,totalItems:totalItems,totalPoints:totalPoints}); }
+ else rounds=shuffle(sets.map(function(_,i){return i;})).slice(0,2);
+ function persist(){ setDraft(sid,"tf",{rounds:rounds,round:round,picks:picks,
+  checked:checked,totalCorrect:totalCorrect,totalItems:totalItems,
+  totalPoints:totalPoints}); }
  function render(){
-  var set=sets[round];
+  var set=sets[rounds[round]];
   if(!picks)picks=new Array(set.items.length).fill(null);
   persist();
   app.innerHTML=actHead(sid,"Đúng – Sai · Buổi "+sid)+
@@ -969,7 +1309,7 @@ function runTF(sid,resume){
   '<div class="feedback" id="fb"></div><div class="qfoot"><button class="btn acc" style="--acc:'+SESSIONS[sid-1].acc+'" id="check"'+
   (checked||picks.some(function(p){return p===null;})?" disabled":"")+'>Kiểm tra</button></div></div>';
   window.scrollTo(0,0); bindBack(sid,"tf");
-  setProg(checked?round+1:round,sets.length);
+  setProg(checked?round+1:round,rounds.length);
   function showChecked(){
    var correct=0;
    set.items.forEach(function(it,idx){
@@ -979,17 +1319,17 @@ function runTF(sid,resume){
     row.querySelector(".why").innerHTML="<b>Đáp án: "+(it[1]?"Đúng":"Sai")+".</b> "+esc(it[2]);
     row.querySelectorAll(".tfbtns button").forEach(function(b){b.disabled=true;});
    });
-   setProg(round+1,sets.length);
+   setProg(round+1,rounds.length);
    var fb=document.getElementById("fb");
    fb.className="feedback on "+(correct>=3?"good":"bad");
    fb.innerHTML='<b class="ttl">Đúng '+correct+"/4 ý — được "+String(BAREM[correct]).replace(".",",")+" điểm</b>"+
      (correct===4?"Trọn vẹn 1,0 điểm của câu này!":"Đọc phần giải thích dưới mỗi ý sai để không mất điểm oan.");
    document.querySelector(".qfoot").innerHTML=
     '<button class="btn acc" style="--acc:'+SESSIONS[sid-1].acc+'" id="nx">'+
-    (round+1<sets.length?"Câu Đúng – Sai tiếp theo":"Xem kết quả")+"</button>";
+    (round+1<rounds.length?"Câu Đúng – Sai tiếp theo":"Xem kết quả")+"</button>";
    document.getElementById("nx").onclick=function(){sClick();round++;
      picks=null; checked=false;
-     if(round<sets.length)render();
+     if(round<rounds.length)render();
      else{ clearDraft(sid,"tf");
        finishActivity(sid,"tf",totalCorrect,totalItems,
          "ý đúng · "+String(Math.round(totalPoints*100)/100).replace(".",",")+"đ"); }};
@@ -1019,13 +1359,15 @@ function runTF(sid,resume){
 }
 /* ================= ĐIỀN KHUYẾT ================= */
 function runFill(sid,resume){
- var data=FILL[sid], answers, words, checked=false, selChip=null;
+ var setIdx=resume&&typeof resume.set==="number"?resume.set:
+   Math.floor(Math.random()*FILL[sid].length);
+ var data=FILL[sid][setIdx], answers, words, checked=false, selChip=null;
  if(resume){ answers=resume.answers.slice(); words=resume.words.slice();
   checked=resume.checked; }
  else{ answers=new Array(data.items.length).fill(null);
   words=shuffle(data.items.map(function(i){return i[1];}).concat(data.distract)); }
  function persist(){ setDraft(sid,"fill",
-  {answers:answers,words:words,checked:checked}); }
+  {set:setIdx,answers:answers,words:words,checked:checked}); }
  function correctCount(){ var c=0;
   data.items.forEach(function(it,idx){ if(answers[idx]===it[1])c++; }); return c; }
  function render(keepScroll){
@@ -1083,7 +1425,11 @@ function runFill(sid,resume){
 }
 /* ================= KÉO THẢ: GHÉP CẶP + SẮP XẾP ================= */
 function runDrag(sid,resume){
- var data=MATCH[sid], selLeft=null, wrong=0;
+ var matchSet=resume&&typeof resume.matchSet==="number"?resume.matchSet:
+   Math.floor(Math.random()*MATCH[sid].length);
+ var orderSet=resume&&typeof resume.orderSet==="number"?resume.orderSet:
+   Math.floor(Math.random()*ORDER[sid].length);
+ var data=MATCH[sid][matchSet], selLeft=null, wrong=0;
  var leftIds,rightIds,matchedIds;
  if(resume&&resume.stage===2){ runOrder(sid,resume); return; }
  if(resume){ leftIds=resume.left.slice(); rightIds=resume.right.slice();
@@ -1092,7 +1438,8 @@ function runDrag(sid,resume){
   rightIds=shuffle(data.pairs.map(function(_,i){return i;}));
   matchedIds=[]; }
  function persist(stage,order,orderChecked){
-  setDraft(sid,"drag",{stage:stage||1,left:leftIds,right:rightIds,
+  setDraft(sid,"drag",{stage:stage||1,matchSet:matchSet,orderSet:orderSet,
+   left:leftIds,right:rightIds,
    matched:matchedIds,wrong:wrong,order:order||null,
    orderChecked:!!orderChecked}); }
  persist(1);
@@ -1120,7 +1467,8 @@ function runDrag(sid,resume){
    foot.innerHTML='<button class="btn acc" style="--acc:'+SESSIONS[sid-1].acc+'" id="nx">Sang vòng 2: Sắp xếp thứ tự</button>';
    document.querySelector(".qcard").appendChild(foot);
    document.getElementById("nx").onclick=function(){sClick();
-    runOrder(sid,{left:leftIds,right:rightIds,matched:matchedIds,wrong:wrong,
+    runOrder(sid,{matchSet:matchSet,orderSet:orderSet,left:leftIds,
+     right:rightIds,matched:matchedIds,wrong:wrong,
      order:null,orderChecked:false});};
   }
  }
@@ -1238,14 +1586,16 @@ function runDrag(sid,resume){
  if(matchedIds.length===data.pairs.length)showMatchDone();
 }
 function runOrder(sid,draft){
- var data=ORDER[sid], matchTotal=MATCH[sid].pairs.length;
  var base=draft||{left:[],right:[],matched:[],wrong:0,order:null,orderChecked:false};
+ var data=ORDER[sid][base.orderSet||0],
+     matchTotal=MATCH[sid][base.matchSet||0].pairs.length;
  var ords;
  if(base.order&&base.order.length===data.items.length)ords=base.order.slice();
  else{ ords=shuffle(data.items.map(function(_,i){return i;}));
   if(ords.every(function(o,i){return o===i;}))ords.reverse(); }
  var checked=!!base.orderChecked;
- function persist(){ setDraft(sid,"drag",{stage:2,left:base.left,right:base.right,
+ function persist(){ setDraft(sid,"drag",{stage:2,matchSet:base.matchSet||0,
+  orderSet:base.orderSet||0,left:base.left,right:base.right,
   matched:base.matched,wrong:base.wrong||0,order:ords,orderChecked:checked}); }
  function correctCount(){ var c=0;
   ords.forEach(function(o,idx){ if(o===idx)c++; }); return c; }
@@ -1294,10 +1644,976 @@ function runOrder(sid,draft){
  }
  render();
 }
+/* ================= QUẢN TRỊ NGÂN HÀNG CÂU HỎI QUA GOOGLE DRIVE =================
+   App tĩnh không có máy chủ riêng. Ngân hàng câu hỏi bổ sung nằm trong một
+   file JSON trên Google Drive của giáo viên; một Apps Script nhỏ (mã mẫu ở
+   mục Hướng dẫn trong màn hình Quản trị) đóng vai cầu nối đọc/ghi file đó.
+   - Đọc: ai có URL cầu nối cũng đọc được câu hỏi ôn tập (học sinh cần đọc).
+   - Ghi: bắt buộc kèm mã quản trị do giáo viên tự đặt trong Apps Script.
+   - File trên Drive giữ riêng tư, Apps Script chạy bằng tài khoản giáo viên.
+   Khi giáo viên đã tạo cầu nối, dán URL /exec vào BANK_BRIDGE_URL dưới đây
+   (và đẩy bản mới lên GitHub/Vercel) thì học sinh mở app là tự tải ngân hàng
+   mới nhất, không phải nhập gì. Trước lúc đó, giáo viên vẫn dùng được màn
+   hình Quản trị để nhập/sửa/xuất câu hỏi và kiểm tra kết nối. */
+var BANK_BRIDGE_URL="";
+var BANK_FILE_NAME="on-tap-ktck1-tin10-bank.json";
+var TYPE_LABEL={mc:"Trắc nghiệm",tf:"Đúng – Sai",fill:"Điền khuyết",
+ match:"Ghép cặp",order:"Sắp xếp",essay:"Tự luận"};
+function deepClone(o){return JSON.parse(JSON.stringify(o));}
+var BASE_BANK={MC:deepClone(MC),TF:deepClone(TF),FILL:deepClone(FILL),
+ MATCH:deepClone(MATCH),ORDER:deepClone(ORDER),ESSAY:deepClone(ESSAY),
+ ESSAY_SESSION:ESSAY_SESSION.slice()};
+var BANK={items:[],loaded:false,dirty:false,updatedAt:null,error:null,source:""};
+var ADMIN={tab:"connect",bridgeUrl:BANK_BRIDGE_URL,token:"",editingId:null,
+ formType:"mc",formSession:1,search:"",filterType:"all",filterSession:"all",
+ importSession:1,importMode:"append",paste:"",flash:null,flashKind:"good",
+ deleteArmed:null,backArmed:false,saveArmed:false,busy:false};
+function escAttr(s){return esc(s).replace(/"/g,"&quot;");}
+function cleanText(v){return typeof v==="string"?v.trim():"";}
+function newItemId(){return "q"+Date.now().toString(36)+
+ Math.random().toString(36).slice(2,8);}
+function normalizeItem(raw){
+ if(!raw||typeof raw!=="object")return null;
+ var type=cleanText(raw.type).toLowerCase();
+ var session=+raw.session; if([1,2,3].indexOf(session)<0)session=1;
+ var id=cleanText(raw.id)||newItemId();
+ var i,items,pairs;
+ if(type==="mc"){
+  var q=cleanText(raw.question||raw.q||raw.text);
+  var opts=Array.isArray(raw.options)?raw.options:
+   (Array.isArray(raw.choices)?raw.choices:[]);
+  opts=opts.map(cleanText);
+  var ans=raw.answer;
+  if(typeof ans==="string"&&/^[A-Da-d]$/.test(ans.trim()))
+   ans="ABCD".indexOf(ans.trim().toUpperCase());
+  ans=+ans;
+  if(!q||opts.length!==4||opts.some(function(o){return !o;})||
+     ans<0||ans>3)return null;
+  return {id:id,type:type,session:session,question:q,
+   code:cleanText(raw.code),options:opts,answer:ans,
+   explain:cleanText(raw.explain||raw.why)};
+ }
+ if(type==="tf"){
+  items=Array.isArray(raw.items)?raw.items:[];
+  items=items.map(function(it){
+   if(Array.isArray(it))return {text:cleanText(it[0]),
+    correct:it[1]===true||it[1]==="true"||it[1]===1,explain:cleanText(it[2])};
+   it=it||{};
+   return {text:cleanText(it.text||it.statement),
+    correct:it.correct===true||it.correct==="true"||it.correct===1,
+    explain:cleanText(it.explain||it.why)};});
+  var title=cleanText(raw.title||raw.question);
+  if(!title||items.length!==4||
+     items.some(function(it){return !it.text;}))return null;
+  return {id:id,type:type,session:session,title:title,items:items};
+ }
+ if(type==="fill"){
+  items=Array.isArray(raw.items)?raw.items:[];
+  items=items.map(function(it){
+   if(Array.isArray(it))return {text:cleanText(it[0]),answer:cleanText(it[1])};
+   it=it||{};
+   return {text:cleanText(it.text||it.question),answer:cleanText(it.answer)};});
+  var distract=(Array.isArray(raw.distractors)?raw.distractors:
+   (Array.isArray(raw.distract)?raw.distract:[])).map(cleanText)
+   .filter(Boolean);
+  if(items.length<3||items.length>8||distract.length<2||
+     items.some(function(it){
+      return it.text.indexOf("___")<0||!it.answer;}))return null;
+  var words=items.map(function(it){return it.answer;}).concat(distract);
+  if(words.some(function(w,idx){return words.indexOf(w)!==idx;}))return null;
+  return {id:id,type:type,session:session,items:items,distractors:distract};
+ }
+ if(type==="match"){
+  pairs=Array.isArray(raw.pairs)?raw.pairs:[];
+  pairs=pairs.map(function(pr){
+   if(Array.isArray(pr))return {left:cleanText(pr[0]),right:cleanText(pr[1])};
+   pr=pr||{};return {left:cleanText(pr.left),right:cleanText(pr.right)};});
+  if(!cleanText(raw.title)||pairs.length<3||pairs.length>8||
+     pairs.some(function(pr){return !pr.left||!pr.right;}))return null;
+  return {id:id,type:type,session:session,title:cleanText(raw.title),pairs:pairs};
+ }
+ if(type==="order"){
+  items=(Array.isArray(raw.items)?raw.items:[]).map(cleanText).filter(Boolean);
+  if(!cleanText(raw.title)||items.length<3||items.length>8)return null;
+  return {id:id,type:type,session:session,title:cleanText(raw.title),items:items};
+ }
+ if(type==="essay"){
+  var eq=cleanText(raw.question||raw.q||raw.text);
+  var outline=cleanText(raw.outline||raw.explain);
+  if(!eq||!outline)return null;
+  return {id:id,type:type,session:session,question:eq,outline:outline};
+ }
+ return null;
+}
+function normalizeItems(list){
+ var out=[],seen={};
+ (Array.isArray(list)?list:[]).forEach(function(raw){
+  var it=normalizeItem(raw);
+  if(it&&!seen[it.id]){seen[it.id]=true;out.push(it);} });
+ return out;
+}
+function itemTitle(it){
+ if(it.type==="mc"||it.type==="essay")return it.question;
+ if(it.type==="fill")return it.items[0].text;
+ return it.title;
+}
+function itemSub(it){
+ if(it.type==="mc")return "Đáp án "+"ABCD"[it.answer]+". "+it.options[it.answer]+
+  (it.explain?" · "+it.explain:"");
+ if(it.type==="tf")return it.items.map(function(x,i){
+  return "abcd"[i]+") "+(x.correct?"Đúng":"Sai");}).join(" · ");
+ if(it.type==="fill")return it.items.length+" chỗ trống · đáp án: "+
+  it.items.map(function(x){return x.answer;}).join(", ");
+ if(it.type==="match")return it.pairs.length+" cặp ghép";
+ if(it.type==="order")return it.items.join(" → ");
+ return it.outline;
+}
+function applyBank(){
+ MC=deepClone(BASE_BANK.MC); TF=deepClone(BASE_BANK.TF);
+ FILL=deepClone(BASE_BANK.FILL); MATCH=deepClone(BASE_BANK.MATCH);
+ ORDER=deepClone(BASE_BANK.ORDER); ESSAY=deepClone(BASE_BANK.ESSAY);
+ ESSAY_SESSION=BASE_BANK.ESSAY_SESSION.slice();
+ BANK.items.forEach(function(it){
+  if(it.type==="mc"){var row=[it.session,it.question,it.options,it.answer,it.explain];
+   if(it.code)row.push(it.code); MC.push(row);}
+  else if(it.type==="tf")TF[it.session].push({t:it.title,
+   items:it.items.map(function(x){return [x.text,x.correct,x.explain];})});
+  else if(it.type==="fill")FILL[it.session].push({
+   items:it.items.map(function(x){return [x.text,x.answer];}),
+   distract:it.distractors.slice()});
+  else if(it.type==="match")MATCH[it.session].push({title:it.title,
+   pairs:it.pairs.map(function(p){return [p.left,p.right];})});
+  else if(it.type==="order")ORDER[it.session].push({title:it.title,
+   items:it.items.slice()});
+  else if(it.type==="essay"){ESSAY.push({q:it.question,o:it.outline});
+   ESSAY_SESSION.push(it.session);}
+ });
+}
+function draftFitsBank(d){
+ if(!d)return false;
+ if(d.type==="mc"||d.type==="mixed")
+  return Array.isArray(d.qids)&&d.qids.length>0&&
+   d.qids.every(function(q){return q<MC.length;});
+ if(d.type==="tf")return Array.isArray(d.rounds)&&
+  d.rounds.every(function(r){return r<TF[d.sid].length;});
+ if(d.type==="fill")return d.set<FILL[d.sid].length;
+ if(d.type==="drag")return d.matchSet<MATCH[d.sid].length&&
+  d.orderSet<ORDER[d.sid].length;
+ return false;
+}
+function validBridgeUrl(url){
+ return /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec(\?.*)?$/
+  .test(cleanText(url));
+}
+function fetchWithTimeout(url,opts,ms){
+ if(typeof AbortController==="undefined")return fetch(url,opts);
+ var ctl=new AbortController(),timer=setTimeout(function(){ctl.abort();},ms||15000);
+ opts=opts||{};opts.signal=ctl.signal;
+ return fetch(url,opts).then(function(r){clearTimeout(timer);return r;},
+  function(e){clearTimeout(timer);throw e;});
+}
+function readBankResponse(r){
+ return r.text().then(function(text){
+  var data=null;
+  try{data=JSON.parse(text);}catch(e){}
+  if(!data)throw new Error("Cầu nối không trả về dữ liệu JSON. "+
+   "Kiểm tra lại URL /exec và quyền truy cập “Bất kỳ ai” khi triển khai.");
+  if(data.ok===false)throw new Error(data.error||"Cầu nối báo lỗi.");
+  if(!r.ok)throw new Error("Cầu nối trả về mã lỗi "+r.status+".");
+  return data;
+ });
+}
+function loadBankFromDrive(url){
+ if(!validBridgeUrl(url))
+  return Promise.reject(new Error("URL cầu nối chưa đúng dạng "+
+   "https://script.google.com/macros/s/.../exec"));
+ return fetchWithTimeout(cleanText(url),{method:"GET",cache:"no-store"},15000)
+  .then(readBankResponse)
+  .then(function(data){
+   var rawItems=Array.isArray(data)?data:data.items;
+   if(!Array.isArray(rawItems))
+    throw new Error("File ngân hàng trên Drive thiếu danh sách items.");
+   BANK.items=normalizeItems(rawItems);
+   BANK.loaded=true;BANK.dirty=false;BANK.error=null;
+   BANK.updatedAt=data.updatedAt||null;BANK.source="drive";
+   applyBank();
+   return {count:BANK.items.length,skipped:rawItems.length-BANK.items.length};
+  });
+}
+function saveBankToDrive(url,token){
+ if(!validBridgeUrl(url))
+  return Promise.reject(new Error("URL cầu nối chưa đúng dạng "+
+   "https://script.google.com/macros/s/.../exec"));
+ if(cleanText(token).length<6)
+  return Promise.reject(new Error("Hãy nhập mã quản trị (từ 6 kí tự) "+
+   "đã đặt trong Apps Script."));
+ return fetchWithTimeout(cleanText(url),{method:"POST",
+   headers:{"Content-Type":"text/plain;charset=utf-8"},
+   body:JSON.stringify({token:cleanText(token),items:BANK.items})},20000)
+  .then(readBankResponse)
+  .then(function(data){
+   BANK.loaded=true;BANK.dirty=false;BANK.error=null;
+   BANK.updatedAt=data.updatedAt||new Date().toISOString();
+   BANK.source="drive";applyBank();
+   return data;
+  });
+}
+/* ----- nhập đề từ file / nội dung dán ----- */
+function parseDelimited(text,delim){
+ var rows=[],row=[],cell="",quoted=false,i,c;
+ for(i=0;i<text.length;i++){c=text[i];
+  if(quoted){
+   if(c==='"'){if(text[i+1]==='"'){cell+='"';i++;}else quoted=false;}
+   else cell+=c;
+  }else if(c==='"')quoted=true;
+  else if(c===delim){row.push(cell);cell="";}
+  else if(c==="\n"||c==="\r"){
+   if(c==="\r"&&text[i+1]==="\n")i++;
+   row.push(cell);cell="";rows.push(row);row=[];
+  }else cell+=c;
+ }
+ row.push(cell);rows.push(row);
+ return rows.filter(function(r){
+  return r.some(function(x){return cleanText(x);});});
+}
+function itemsFromDelimited(text,defaultSession){
+ var firstLine=text.split(/\r?\n/)[0]||"";
+ var delim=firstLine.indexOf("\t")>-1?"\t":
+  (firstLine.indexOf(";")>-1?";":",");
+ var rows=parseDelimited(text,delim),items=[],skipped=0;
+ rows.forEach(function(r,idx){
+  var cells=r.map(cleanText);
+  if(idx===0&&/buổi|session|câu hỏi|question/i.test(cells.join(" ")))return;
+  var session=defaultSession,base=0;
+  if(/^[123]$/.test(cells[0])){session=+cells[0];base=1;}
+  var it=normalizeItem({type:"mc",session:session,
+   question:cells[base],options:cells.slice(base+1,base+5),
+   answer:cells[base+5],explain:cells[base+6]||""});
+  if(it)items.push(it);else skipped++;
+ });
+ return {items:items,skipped:skipped};
+}
+function itemsFromPlainText(text,defaultSession){
+ var normalized=text.replace(/\r\n?/g,"\n");
+ var blocks=normalized.split(/\n(?=\s*(?:Câu|Cau)\s+\d+\s*[:.)])/i)
+  .filter(function(b){return cleanText(b);});
+ var items=[],skipped=0;
+ blocks.forEach(function(block){
+  var lines=block.split("\n").map(function(l){return l.trim();})
+   .filter(Boolean);
+  var qLines=[],opts={},answer="",explain="",mode="q";
+  lines.forEach(function(line,idx){
+   var m;
+   if(idx===0){
+    qLines.push(line.replace(/^(?:Câu|Cau)\s+\d+\s*[:.)]\s*/i,""));return;}
+   if((m=line.match(/^([A-D])\s*[.)]\s*(.+)$/))){
+    mode="opt";opts[m[1]]=m[2].trim();return;}
+   if((m=line.match(/^(?:Đáp án|Dap an|ĐA)\s*[:.)]?\s*([A-D])/i))){
+    mode="ans";answer=m[1].toUpperCase();return;}
+   if((m=line.match(/^(?:Giải thích|Giai thich)\s*[:.)]?\s*(.*)$/i))){
+    mode="why";explain=m[1].trim();return;}
+   if(mode==="q")qLines.push(line);
+   else if(mode==="why")explain+=(explain?" ":"")+line;
+  });
+  var it=normalizeItem({type:"mc",session:defaultSession,
+   question:qLines.join(" "),
+   options:[opts.A||"",opts.B||"",opts.C||"",opts.D||""],
+   answer:answer,explain:explain});
+  if(it)items.push(it);else skipped++;
+ });
+ return {items:items,skipped:skipped};
+}
+function parseImportText(text,filename,defaultSession){
+ var name=(filename||"").toLowerCase(),trimmed=text.trim();
+ if(!trimmed)throw new Error("Nội dung nhập đang trống.");
+ if(name.endsWith(".json")||trimmed[0]==="{"||trimmed[0]==="["){
+  var data;
+  try{data=JSON.parse(trimmed);}
+  catch(e){throw new Error("File JSON không đọc được: "+e.message);}
+  var raw=Array.isArray(data)?data:data.items;
+  if(!Array.isArray(raw))
+   throw new Error("File JSON phải có dạng {\"items\":[...]} hoặc một mảng câu hỏi.");
+  var items=normalizeItems(raw);
+  return {items:items,skipped:raw.length-items.length};
+ }
+ if(/\.(csv|tsv)$/.test(name)||
+    /^[123]\s*[\t;,]/.test(trimmed)||
+    /^(buổi|session|câu hỏi|question)\b/i.test(trimmed))
+  return itemsFromDelimited(trimmed,defaultSession);
+ return itemsFromPlainText(trimmed,defaultSession);
+}
+function mergeImported(newItems,mode){
+ var added=0,dup=0;
+ if(mode==="replace"){BANK.items=newItems.slice();added=newItems.length;}
+ else{
+  var keys={};
+  BANK.items.forEach(function(it){
+   keys[it.type+"|"+itemTitle(it).toLowerCase()]=true;});
+  newItems.forEach(function(it){
+   var k=it.type+"|"+itemTitle(it).toLowerCase();
+   if(keys[k])dup++;
+   else{keys[k]=true;BANK.items.push(it);added++;}
+  });
+ }
+ if(added){BANK.dirty=true;applyBank();}
+ return {added:added,dup:dup};
+}
+function downloadText(filename,content,mime){
+ var blob=new Blob([content],{type:mime||"text/plain;charset=utf-8"});
+ var url=URL.createObjectURL(blob),a=document.createElement("a");
+ a.href=url;a.download=filename;document.body.appendChild(a);a.click();
+ a.remove();setTimeout(function(){URL.revokeObjectURL(url);},800);
+}
+function bankExportJson(){
+ return JSON.stringify({version:1,updatedAt:new Date().toISOString(),
+  items:BANK.items},null,2);
+}
+var APPS_SCRIPT_CODE=[
+"// Cầu nối ngân hàng câu hỏi Ôn tập KTCK1 Tin học 10 <-> Google Drive",
+"// 1) Đổi ADMIN_TOKEN thành mã quản trị riêng của thầy (từ 6 kí tự).",
+"// 2) Triển khai > Ứng dụng web > Thực thi với tư cách: Tôi;",
+"//    Ai có quyền truy cập: Bất kỳ ai. Sao chép URL kết thúc bằng /exec.",
+"const FILE_NAME = '"+BANK_FILE_NAME+"';",
+"const ADMIN_TOKEN = 'DOI_MAT_KHAU_QUAN_TRI';",
+"",
+"function bankFile_() {",
+"  var files = DriveApp.getFilesByName(FILE_NAME);",
+"  var latest = null;",
+"  while (files.hasNext()) {",
+"    var f = files.next();",
+"    if (!latest || f.getLastUpdated() > latest.getLastUpdated()) latest = f;",
+"  }",
+"  if (latest) return latest;",
+"  var empty = JSON.stringify({version: 1, updatedAt: new Date().toISOString(), items: []}, null, 2);",
+"  return DriveApp.createFile(FILE_NAME, empty, MimeType.PLAIN_TEXT);",
+"}",
+"",
+"function output_(obj) {",
+"  return ContentService.createTextOutput(JSON.stringify(obj))",
+"    .setMimeType(ContentService.MimeType.JSON);",
+"}",
+"",
+"function doGet() {",
+"  try {",
+"    var data = JSON.parse(bankFile_().getBlob().getDataAsString());",
+"    if (!Array.isArray(data.items)) data = {version: 1, updatedAt: null, items: []};",
+"    data.ok = true;",
+"    return output_(data);",
+"  } catch (err) {",
+"    return output_({ok: false, error: String(err)});",
+"  }",
+"}",
+"",
+"function doPost(e) {",
+"  try {",
+"    var body = JSON.parse(e.postData.contents);",
+"    if (!body || body.token !== ADMIN_TOKEN) {",
+"      return output_({ok: false, error: 'Sai mã quản trị.'});",
+"    }",
+"    if (!Array.isArray(body.items) || body.items.length > 2000) {",
+"      return output_({ok: false, error: 'Danh sách câu hỏi không hợp lệ.'});",
+"    }",
+"    var payload = {version: 1, updatedAt: new Date().toISOString(), items: body.items};",
+"    bankFile_().setContent(JSON.stringify(payload, null, 2));",
+"    return output_({ok: true, count: body.items.length, updatedAt: payload.updatedAt});",
+"  } catch (err) {",
+"    return output_({ok: false, error: String(err)});",
+"  }",
+"}"
+].join("\n");
+var SAMPLE_TEXT=[
+"Câu 1: Nội dung câu hỏi trắc nghiệm viết ở đây?",
+"A. Phương án thứ nhất",
+"B. Phương án thứ hai",
+"C. Phương án thứ ba",
+"D. Phương án thứ tư",
+"Đáp án: B",
+"Giải thích: Lí do đáp án B đúng (không bắt buộc).",
+"",
+"Câu 2: Câu hỏi tiếp theo?",
+"A. ...",
+"B. ...",
+"C. ...",
+"D. ...",
+"Đáp án: A"
+].join("\n");
+var SAMPLE_JSON=JSON.stringify({version:1,items:[
+ {type:"mc",session:1,question:"Câu hỏi trắc nghiệm mẫu?",
+  options:["Phương án A","Phương án B","Phương án C","Phương án D"],
+  answer:"B",explain:"Giải thích đáp án."},
+ {type:"tf",session:1,title:"Về chủ đề mẫu:",items:[
+  {text:"Phát biểu a.",correct:true,explain:"Giải thích."},
+  {text:"Phát biểu b.",correct:false,explain:"Giải thích."},
+  {text:"Phát biểu c.",correct:true,explain:"Giải thích."},
+  {text:"Phát biểu d.",correct:false,explain:"Giải thích."}]},
+ {type:"fill",session:2,items:[
+  {text:"Câu có chỗ trống ___ thứ nhất.",answer:"đáp án 1"},
+  {text:"Câu có chỗ trống ___ thứ hai.",answer:"đáp án 2"},
+  {text:"Câu có chỗ trống ___ thứ ba.",answer:"đáp án 3"}],
+  distractors:["từ gây nhiễu 1","từ gây nhiễu 2"]}
+]},null,2);
+/* ----- giao diện quản trị ----- */
+function adminFlash(kind,html){ADMIN.flash=html;ADMIN.flashKind=kind;}
+function flashHtml(){
+ return ADMIN.flash?'<div class="statusbox on '+ADMIN.flashKind+'">'+
+  ADMIN.flash+"</div>":"";
+}
+function connPillHtml(){
+ if(BANK.error)return '<span class="connpill err"><i></i>Chưa tải được từ Drive</span>';
+ if(BANK.loaded&&BANK.dirty)
+  return '<span class="connpill"><i></i>Có thay đổi chưa lưu lên Drive</span>';
+ if(BANK.loaded)return '<span class="connpill ok"><i></i>Đã đồng bộ với Google Drive'+
+  (BANK.updatedAt?" · "+esc(new Date(BANK.updatedAt).toLocaleString("vi-VN")):"")+"</span>";
+ return '<span class="connpill"><i></i>Chưa kết nối Drive — đang dùng ngân hàng có sẵn trong app</span>';
+}
+function syncAdminInputs(){
+ var u=document.getElementById("bridgeUrl"),t=document.getElementById("adminToken");
+ if(u)ADMIN.bridgeUrl=u.value.trim();
+ if(t)ADMIN.token=t.value;
+ var p=document.getElementById("importPaste");
+ if(p)ADMIN.paste=p.value;
+}
+function sessionOptions(sel){
+ return [1,2,3].map(function(s){
+  return '<option value="'+s+'"'+(s===sel?" selected":"")+">Buổi "+s+"</option>";
+ }).join("");
+}
+function typeOptions(sel,all){
+ var h=all?'<option value="all"'+(sel==="all"?" selected":"")+
+  ">Mọi dạng câu</option>":"";
+ return h+Object.keys(TYPE_LABEL).map(function(t){
+  return '<option value="'+t+'"'+(t===sel?" selected":"")+">"+
+   TYPE_LABEL[t]+"</option>";}).join("");
+}
+function connectPanelHtml(){
+ return '<section class="adminpanel"><h3>Kết nối Google Drive</h3>'+
+ '<p class="lead">Ngân hàng câu hỏi bổ sung lưu trong file <code class="inline">'+
+ BANK_FILE_NAME+'</code> trên Drive của thầy. App đọc/ghi file đó qua cầu nối '+
+ 'Apps Script (mục <b>Hướng dẫn</b> có mã mẫu và từng bước tạo). '+
+ 'Mã quản trị chỉ giữ trong phiên mở trang này, không lưu lại trên máy.</p>'+
+ flashHtml()+
+ '<div class="fgrid" style="margin-top:14px">'+
+ '<div class="field"><label for="bridgeUrl">URL cầu nối Apps Script (kết thúc bằng /exec)</label>'+
+ '<input id="bridgeUrl" type="url" inputmode="url" autocomplete="off" '+
+ 'placeholder="https://script.google.com/macros/s/.../exec" value="'+
+ escAttr(ADMIN.bridgeUrl)+'">'+
+ (BANK_BRIDGE_URL?'<small>URL này đã được gắn cố định trong app: học sinh mở app là tự tải ngân hàng mới nhất.</small>'
+  :'<small>Chưa gắn cố định trong app. Sau khi tạo cầu nối và kiểm tra chạy tốt, gửi URL này để gắn vào bản web trên Vercel — từ đó học sinh tự tải ngân hàng mới, không phải nhập gì.</small>')+
+ '</div>'+
+ '<div class="field"><label for="adminToken">Mã quản trị (chỉ cần khi lưu lên Drive)</label>'+
+ '<input id="adminToken" type="password" autocomplete="off" '+
+ 'placeholder="Mã đã đặt trong Apps Script" value="'+escAttr(ADMIN.token)+'">'+
+ '<small>Ai có URL cầu nối cũng đọc được câu hỏi ôn tập; chỉ người có mã này mới ghi/sửa được ngân hàng trên Drive.</small></div></div>'+
+ '<div class="btnrow"><button class="btn ghost" id="loadDriveBtn">Tải ngân hàng từ Drive</button>'+
+ '<button class="btn" id="saveDriveBtn">Lưu ngân hàng lên Drive</button></div>'+
+ '<div class="statusbox warn on" style="margin-top:16px"><b>Lưu ý:</b> chỉ đưa '+
+ 'đề ôn tập lên Drive. Không đưa đề kiểm tra gốc hay đáp án đề thi thật, vì '+
+ 'câu hỏi ôn tập được đọc công khai qua URL cầu nối để học sinh luyện tập.</div>'+
+ '</section>';
+}
+function formFieldsHtml(it){
+ var t=ADMIN.formType,h="";
+ if(t==="mc"){
+  h+='<div class="field"><label for="f_question">Câu hỏi</label>'+
+  '<textarea id="f_question" placeholder="Nhập nội dung câu hỏi">'+
+  esc(it?it.question:"")+"</textarea></div>"+
+  '<div class="field"><label for="f_code">Đoạn mã Python (nếu có)</label>'+
+  '<textarea id="f_code" placeholder="Để trống nếu câu hỏi không có mã">'+
+  esc(it?it.code:"")+"</textarea></div>"+
+  '<div class="fgrid two">'+[0,1,2,3].map(function(i){
+   return '<div class="field"><label for="f_opt'+i+'">Phương án '+"ABCD"[i]+
+   '</label><input id="f_opt'+i+'" aria-label="Phương án '+"ABCD"[i]+'" value="'+
+   escAttr(it?it.options[i]:"")+'"></div>';}).join("")+"</div>"+
+  '<div class="fgrid two"><div class="field"><label for="f_answer">Đáp án đúng</label>'+
+  '<select id="f_answer">'+[0,1,2,3].map(function(i){
+   return '<option value="'+i+'"'+(it&&it.answer===i?" selected":"")+">"+
+   "ABCD"[i]+"</option>";}).join("")+"</select></div>"+
+  '<div class="field"><label for="f_explain">Giải thích</label>'+
+  '<input id="f_explain" value="'+escAttr(it?it.explain:"")+
+  '" placeholder="Vì sao đáp án này đúng"></div></div>';
+ }else if(t==="tf"){
+  h+='<div class="field"><label for="f_title">Tiêu đề câu Đúng – Sai</label>'+
+  '<input id="f_title" value="'+escAttr(it?it.title:"")+
+  '" placeholder="Ví dụ: Về mạng máy tính và an toàn trên không gian mạng:"></div>'+
+  [0,1,2,3].map(function(i){
+   var x=it?it.items[i]:null;
+   return '<div class="tfedit"><div class="row">'+
+   '<div class="field"><label for="f_stmt'+i+'">Ý '+"abcd"[i]+")</label>"+
+   '<input id="f_stmt'+i+'" aria-label="Ý '+"abcd"[i]+'" value="'+escAttr(x?x.text:"")+'"></div>'+
+   '<div class="field"><label for="f_correct'+i+'">Đáp án</label>'+
+   '<select id="f_correct'+i+'"><option value="1"'+
+   (x&&x.correct?" selected":"")+'>Đúng</option><option value="0"'+
+   (x&&!x.correct?" selected":"")+">Sai</option></select></div></div>"+
+   '<div class="field"><label for="f_why'+i+'">Giải thích ý '+"abcd"[i]+
+   '</label><input id="f_why'+i+'" aria-label="Giải thích ý '+"abcd"[i]+'" value="'+escAttr(x?x.explain:"")+'"></div></div>';
+  }).join("");
+ }else if(t==="fill"){
+  h+='<div class="field"><label for="f_lines">Các câu điền khuyết</label>'+
+  '<textarea id="f_lines" style="min-height:150px" placeholder="Mỗi dòng một câu: nội dung có ___ | đáp án">'+
+  esc(it?it.items.map(function(x){return x.text+" | "+x.answer;}).join("\n"):"")+
+  '</textarea><small>Mỗi dòng viết: câu có dấu ___ rồi dấu | rồi đáp án. '+
+  'Từ 3 đến 8 dòng.</small></div>'+
+  '<div class="field"><label for="f_distract">Từ gây nhiễu (cách nhau bằng dấu phẩy)</label>'+
+  '<input id="f_distract" value="'+
+  escAttr(it?it.distractors.join(", "):"")+
+  '" placeholder="Ví dụ: WAN, virus, tài sản"></div>';
+ }else if(t==="match"){
+  h+='<div class="field"><label for="f_title">Tiêu đề bộ ghép cặp</label>'+
+  '<input id="f_title" value="'+escAttr(it?it.title:"")+
+  '" placeholder="Ví dụ: Ghép khái niệm với mô tả đúng"></div>'+
+  '<div class="field"><label for="f_pairs">Các cặp ghép</label>'+
+  '<textarea id="f_pairs" style="min-height:170px" placeholder="Mỗi dòng một cặp: vế trái | vế phải">'+
+  esc(it?it.pairs.map(function(p){return p.left+" | "+p.right;}).join("\n"):"")+
+  '</textarea><small>Mỗi dòng một cặp đúng, ngăn cách bằng dấu |. Từ 3 đến 8 cặp; app tự xáo trộn khi học sinh làm.</small></div>';
+ }else if(t==="order"){
+  h+='<div class="field"><label for="f_title">Tiêu đề bộ sắp xếp</label>'+
+  '<input id="f_title" value="'+escAttr(it?it.title:"")+
+  '" placeholder="Ví dụ: Sắp xếp đúng quy trình..."></div>'+
+  '<div class="field"><label for="f_items">Các mục theo đúng thứ tự</label>'+
+  '<textarea id="f_items" style="min-height:150px" placeholder="Mỗi dòng một mục, viết theo thứ tự đúng">'+
+  esc(it?it.items.join("\n"):"")+
+  '</textarea><small>Mỗi dòng một mục, từ 3 đến 8 mục; app tự xáo trộn khi học sinh làm.</small></div>';
+ }else{
+  h+='<div class="field"><label for="f_question">Câu hỏi tự luận</label>'+
+  '<textarea id="f_question">'+esc(it?it.question:"")+"</textarea></div>"+
+  '<div class="field"><label for="f_outline">Dàn ý / đáp án gợi ý</label>'+
+  '<textarea id="f_outline" style="min-height:130px">'+
+  esc(it?it.outline:"")+"</textarea></div>";
+ }
+ return h;
+}
+function formPanelHtml(){
+ var it=ADMIN.editingId?BANK.items.filter(function(x){
+  return x.id===ADMIN.editingId;})[0]:null;
+ return '<section class="adminpanel"><h3>'+
+ (it?"Sửa câu hỏi":"Thêm câu hỏi")+'</h3>'+
+ '<p class="lead">Câu thêm/sửa ở đây nằm trong danh sách ngân hàng bổ sung. '+
+ 'Xong bấm <b>Lưu ngân hàng lên Drive</b> ở mục Kết nối Drive thì học sinh mới thấy bản mới.</p>'+
+ flashHtml()+
+ '<div class="fgrid" style="margin-top:14px"><div class="fgrid two">'+
+ '<div class="field"><label for="f_type">Dạng câu</label><select id="f_type">'+
+ typeOptions(ADMIN.formType,false)+"</select></div>"+
+ '<div class="field"><label for="f_session">Buổi học</label><select id="f_session">'+
+ sessionOptions(ADMIN.formSession)+"</select></div></div>"+
+ formFieldsHtml(it)+"</div>"+
+ '<div class="btnrow"><button class="btn" id="saveItemBtn">'+
+ (it?"Lưu thay đổi":"Thêm vào ngân hàng")+"</button>"+
+ (it?'<button class="btn ghost" id="cancelEditBtn">Huỷ sửa</button>':"")+
+ "</div></section>";
+}
+function filteredItems(){
+ var q=ADMIN.search.trim().toLowerCase();
+ return BANK.items.filter(function(it){
+  if(ADMIN.filterType!=="all"&&it.type!==ADMIN.filterType)return false;
+  if(ADMIN.filterSession!=="all"&&it.session!==+ADMIN.filterSession)return false;
+  if(q&&(itemTitle(it)+" "+itemSub(it)).toLowerCase().indexOf(q)<0)return false;
+  return true;
+ });
+}
+function adminListHtml(){
+ var list=filteredItems();
+ if(!BANK.items.length)
+  return '<div class="emptybox">Chưa có câu hỏi bổ sung nào.<br>'+
+  'Thêm câu ở mục <b>Thêm câu</b>, nhập đề ở mục <b>Nhập / Xuất</b>, '+
+  'hoặc tải ngân hàng đã có từ Drive ở mục <b>Kết nối Drive</b>.</div>';
+ if(!list.length)
+  return '<div class="emptybox">Không có câu nào khớp bộ lọc hiện tại.</div>';
+ return list.map(function(it){
+  var armed=ADMIN.deleteArmed===it.id;
+  return '<article class="qitem"><div class="meta"><span>'+TYPE_LABEL[it.type]+
+  '</span><span>Buổi '+it.session+'</span><span class="custom">Câu bổ sung</span></div>'+
+  "<p>"+esc(itemTitle(it))+'</p><div class="sub">'+esc(itemSub(it))+"</div>"+
+  '<div class="ops"><button data-edit="'+escAttr(it.id)+'">Sửa</button>'+
+  '<button data-dup="'+escAttr(it.id)+'">Nhân bản</button>'+
+  '<button class="del'+(armed?" armed":"")+'" data-del="'+escAttr(it.id)+'">'+
+  (armed?"Bấm lần nữa để xoá":"Xoá")+"</button></div></article>";
+ }).join("");
+}
+function listPanelHtml(){
+ return '<section class="adminpanel"><h3>Danh sách câu hỏi bổ sung ('+
+ BANK.items.length+' câu/bộ)</h3>'+
+ '<p class="lead">Đây là phần ngân hàng lưu trên Drive, cộng thêm vào '+
+ BASE_BANK.MC.length+' câu trắc nghiệm và các bộ có sẵn trong app. '+
+ 'Xoá ở đây chỉ xoá câu bổ sung, không đụng câu có sẵn.</p>'+
+ flashHtml()+
+ '<div class="fgrid" style="margin-top:14px"><div class="fgrid two">'+
+ '<div class="field"><label for="adminSearch">Tìm theo nội dung</label>'+
+ '<input id="adminSearch" type="search" value="'+escAttr(ADMIN.search)+
+ '" placeholder="Gõ từ khoá..."></div>'+
+ '<div class="fgrid two"><div class="field"><label for="filterType">Dạng câu</label>'+
+ '<select id="filterType">'+typeOptions(ADMIN.filterType,true)+"</select></div>"+
+ '<div class="field"><label for="filterSession">Buổi</label>'+
+ '<select id="filterSession"><option value="all"'+
+ (ADMIN.filterSession==="all"?" selected":"")+'>Mọi buổi</option>'+
+ sessionOptions(ADMIN.filterSession==="all"?0:+ADMIN.filterSession)+
+ "</select></div></div></div></div>"+
+ '<div class="qlist" id="adminList">'+adminListHtml()+"</div></section>";
+}
+function importPanelHtml(){
+ return '<section class="adminpanel"><h3>Nhập đề / Xuất ngân hàng</h3>'+
+ '<p class="lead">Nhập được file <b>JSON</b> (đủ 6 dạng câu), '+
+ '<b>CSV/TSV</b> và <b>TXT</b> theo mẫu (trắc nghiệm). File Word/PDF app '+
+ 'không tự đọc được — thầy lưu/chuyển nội dung đề ôn tập sang TXT, CSV '+
+ 'hoặc JSON theo mẫu rồi nhập tại đây.</p>'+
+ flashHtml()+
+ '<div class="fgrid" style="margin-top:14px"><div class="fgrid two">'+
+ '<div class="field"><label for="importSession">Buổi mặc định cho câu nhập vào</label>'+
+ '<select id="importSession">'+sessionOptions(ADMIN.importSession)+"</select></div>"+
+ '<div class="field"><label for="importMode">Cách nhập</label>'+
+ '<select id="importMode"><option value="append"'+
+ (ADMIN.importMode==="append"?" selected":"")+
+ '>Thêm vào ngân hàng hiện có</option><option value="replace"'+
+ (ADMIN.importMode==="replace"?" selected":"")+
+ '>Thay toàn bộ ngân hàng bổ sung</option></select></div></div>'+
+ '<div class="field"><label for="importFile">Chọn file đề (.json, .csv, .tsv, .txt)</label>'+
+ '<input id="importFile" type="file" accept=".json,.csv,.tsv,.txt"></div>'+
+ '<div class="field"><label for="importPaste">Hoặc dán nội dung đề vào đây</label>'+
+ '<textarea id="importPaste" style="min-height:170px" '+
+ 'placeholder="Câu 1: ...&#10;A. ...&#10;B. ...&#10;C. ...&#10;D. ...&#10;Đáp án: B">'+
+ esc(ADMIN.paste)+"</textarea></div></div>"+
+ '<div class="btnrow"><button class="btn" id="importPasteBtn">Nhập nội dung đã dán</button></div>'+
+ "<h4>Xuất file</h4>"+
+ '<p class="lead">Xuất JSON để sao lưu, hoặc tải file đó lên Drive với đúng tên '+
+ '<code class="inline">'+BANK_FILE_NAME+'</code> — cầu nối Apps Script sẽ đọc '+
+ 'file mới nhất mang tên này.</p>'+
+ '<div class="btnrow"><button class="btn ghost" id="exportBtn">Xuất ngân hàng JSON</button>'+
+ '<button class="btn ghost" id="sampleJsonBtn">Tải mẫu JSON</button>'+
+ '<button class="btn ghost" id="sampleTxtBtn">Tải mẫu TXT</button></div>'+
+ "</section>";
+}
+function guidePanelHtml(){
+ return '<section class="adminpanel"><h3>Hướng dẫn tạo cầu nối Google Drive</h3>'+
+ '<p class="lead">Làm một lần duy nhất, khoảng 5 phút. Sau đó mỗi lần cập nhật '+
+ 'đề, thầy chỉ mở màn hình Quản trị này, sửa câu hỏi rồi bấm lưu lên Drive.</p>'+
+ '<ol class="guidesteps">'+
+ '<li>Mở <b>script.google.com</b> bằng tài khoản Google của thầy, chọn <b>Dự án mới</b>.</li>'+
+ '<li>Xoá mã mẫu, dán toàn bộ mã cầu nối ở dưới vào. Đổi dòng '+
+ '<code class="inline">ADMIN_TOKEN</code> thành mã quản trị riêng của thầy.</li>'+
+ '<li>Bấm <b>Triển khai → Triển khai mới</b>, chọn loại <b>Ứng dụng web</b>. '+
+ 'Mục <b>Thực thi với tư cách</b> chọn <b>Tôi</b>; mục <b>Ai có quyền truy cập</b> '+
+ 'chọn <b>Bất kỳ ai</b>. Cấp quyền truy cập Drive khi Google hỏi.</li>'+
+ '<li>Sao chép URL kết thúc bằng <code class="inline">/exec</code>, dán vào mục '+
+ '<b>Kết nối Drive</b> ở màn hình này rồi bấm <b>Tải ngân hàng từ Drive</b> để kiểm tra. '+
+ 'Lần đầu cầu nối tự tạo file <code class="inline">'+BANK_FILE_NAME+'</code> trên Drive.</li>'+
+ '<li>Gửi URL /exec đó để gắn cố định vào bản web trên Vercel. Từ đó học sinh '+
+ 'mở app là tự tải ngân hàng mới nhất trên Drive.</li>'+
+ '<li>Nếu thầy muốn tự tải đề lên Drive: xuất JSON ở mục <b>Nhập / Xuất</b>, '+
+ 'tải lên Drive với đúng tên <code class="inline">'+BANK_FILE_NAME+'</code>. '+
+ 'Cầu nối luôn đọc file mới nhất mang tên này.</li></ol>'+
+ '<div class="statusbox warn on"><b>Bảo mật:</b> file trên Drive vẫn riêng tư. '+
+ 'URL cầu nối đọc được câu hỏi ôn tập (học sinh cần đọc để luyện), nhưng ghi/sửa '+
+ 'bắt buộc có mã quản trị. Đừng đưa đề thi gốc hay đáp án đề thật lên ngân hàng này.</div>'+
+ "<h4>Mã cầu nối Apps Script</h4>"+
+ '<textarea class="scriptbox" id="scriptCode" readonly spellcheck="false">'+
+ esc(APPS_SCRIPT_CODE)+"</textarea>"+
+ '<div class="btnrow"><button class="btn" id="copyScriptBtn">Sao chép mã cầu nối</button>'+
+ '<button class="btn ghost" id="downloadScriptBtn">Tải mã (.gs)</button></div>'+
+ "</section>";
+}
+function collectFormItem(){
+ function val(id){var el=document.getElementById(id);
+  return el?el.value.trim():"";}
+ var t=ADMIN.formType,session=+val("f_session")||1;
+ var raw={id:ADMIN.editingId||newItemId(),type:t,session:session};
+ var lines;
+ if(t==="mc"){
+  raw.question=val("f_question");raw.code=val("f_code");
+  raw.options=[0,1,2,3].map(function(i){return val("f_opt"+i);});
+  raw.answer=+val("f_answer");raw.explain=val("f_explain");
+  if(!raw.question)return {error:"Hãy nhập nội dung câu hỏi."};
+  if(raw.options.some(function(o){return !o;}))
+   return {error:"Hãy nhập đủ 4 phương án A, B, C, D."};
+ }else if(t==="tf"){
+  raw.title=val("f_title");
+  raw.items=[0,1,2,3].map(function(i){return {
+   text:val("f_stmt"+i),correct:val("f_correct"+i)==="1",
+   explain:val("f_why"+i)};});
+  if(!raw.title)return {error:"Hãy nhập tiêu đề câu Đúng – Sai."};
+  if(raw.items.some(function(x){return !x.text;}))
+   return {error:"Hãy nhập đủ 4 ý a, b, c, d."};
+ }else if(t==="fill"){
+  lines=val("f_lines").split(/\n/).map(function(l){return l.trim();})
+   .filter(Boolean);
+  raw.items=lines.map(function(l){
+   var idx=l.lastIndexOf("|");
+   return idx<0?{text:l,answer:""}:
+    {text:l.slice(0,idx).trim(),answer:l.slice(idx+1).trim()};});
+  raw.distractors=val("f_distract").split(",").map(function(x){
+   return x.trim();}).filter(Boolean);
+  if(raw.items.length<3||raw.items.length>8)
+   return {error:"Bộ điền khuyết cần từ 3 đến 8 dòng."};
+  if(raw.items.some(function(x){
+    return x.text.indexOf("___")<0||!x.answer;}))
+   return {error:"Mỗi dòng phải có dấu ___ và đáp án sau dấu |."};
+  if(raw.distractors.length<2)
+   return {error:"Hãy nhập ít nhất 2 từ gây nhiễu."};
+ }else if(t==="match"){
+  raw.title=val("f_title");
+  lines=val("f_pairs").split(/\n/).map(function(l){return l.trim();})
+   .filter(Boolean);
+  raw.pairs=lines.map(function(l){
+   var idx=l.indexOf("|");
+   return idx<0?{left:l,right:""}:
+    {left:l.slice(0,idx).trim(),right:l.slice(idx+1).trim()};});
+  if(!raw.title)return {error:"Hãy nhập tiêu đề bộ ghép cặp."};
+  if(raw.pairs.length<3||raw.pairs.length>8||
+     raw.pairs.some(function(p){return !p.left||!p.right;}))
+   return {error:"Cần 3–8 cặp, mỗi dòng viết: vế trái | vế phải."};
+ }else if(t==="order"){
+  raw.title=val("f_title");
+  raw.items=val("f_items").split(/\n/).map(function(l){return l.trim();})
+   .filter(Boolean);
+  if(!raw.title)return {error:"Hãy nhập tiêu đề bộ sắp xếp."};
+  if(raw.items.length<3||raw.items.length>8)
+   return {error:"Cần từ 3 đến 8 mục, mỗi dòng một mục."};
+ }else{
+  raw.question=val("f_question");raw.outline=val("f_outline");
+  if(!raw.question||!raw.outline)
+   return {error:"Hãy nhập câu hỏi tự luận và dàn ý."};
+ }
+ var it=normalizeItem(raw);
+ if(!it)return {error:"Dữ liệu chưa hợp lệ (kiểm tra trùng đáp án/từ gây nhiễu hoặc thiếu trường)."};
+ return {item:it};
+}
+function showAdmin(tab,keepScroll){
+ pauseOpenDrafts();
+ syncAdminInputs();
+ if(tab)ADMIN.tab=tab;
+ var y=window.scrollY||0;
+ var byType={};Object.keys(TYPE_LABEL).forEach(function(t){byType[t]=0;});
+ BANK.items.forEach(function(it){byType[it.type]++;});
+ var tabs=[["connect","Kết nối Drive"],["form","Thêm câu"],
+  ["list","Danh sách ("+BANK.items.length+")"],["import","Nhập / Xuất"],
+  ["guide","Hướng dẫn"]];
+ var panel=ADMIN.tab==="form"?formPanelHtml():
+  ADMIN.tab==="list"?listPanelHtml():
+  ADMIN.tab==="import"?importPanelHtml():
+  ADMIN.tab==="guide"?guidePanelHtml():connectPanelHtml();
+ app.innerHTML='<button class="backbtn" id="adminBack">'+ICON.back+
+ ' Về lộ trình</button>'+
+ '<section class="adminhead"><h2>Quản trị đề &amp; câu hỏi</h2>'+
+ '<p>Cập nhật ngân hàng câu hỏi ôn tập lưu trên Google Drive. '+
+ 'Câu bổ sung tự cộng vào các buổi học và phần kiểm tra nhanh của học sinh.</p>'+
+ '<div class="connline">'+connPillHtml()+"</div></section>"+
+ '<div class="adminstats">'+
+ '<div class="astat"><b>'+BANK.items.length+'</b><span>câu/bộ bổ sung trên Drive</span></div>'+
+ '<div class="astat"><b>'+MC.length+'</b><span>câu trắc nghiệm trong ngân hàng</span></div>'+
+ '<div class="astat"><b>'+(TF[1].length+TF[2].length+TF[3].length)+
+ '</b><span>bộ Đúng – Sai</span></div>'+
+ '<div class="astat"><b>'+(byType.fill+byType.match+byType.order+byType.essay)+
+ '</b><span>bộ điền/ghép/sắp xếp/tự luận bổ sung</span></div></div>'+
+ '<nav class="admintabs">'+tabs.map(function(t){
+  return '<button data-tab="'+t[0]+'"'+
+   (ADMIN.tab===t[0]?' class="on"':"")+">"+t[1]+"</button>";}).join("")+"</nav>"+
+ panel;
+ window.scrollTo(0,keepScroll?y:0);
+ document.getElementById("adminBack").onclick=function(){
+  syncAdminInputs();
+  if(BANK.dirty&&!ADMIN.backArmed){
+   ADMIN.backArmed=true;
+   adminFlash("warn","<b>Chưa lưu lên Drive.</b> Thay đổi mới chỉ nằm trong "+
+    "phiên mở trang này. Bấm <b>Lưu ngân hàng lên Drive</b> ở mục Kết nối Drive, "+
+    "hoặc bấm Về lộ trình lần nữa để rời đi và bỏ thay đổi.");
+   ADMIN.tab="connect";showAdmin("connect");return;
+  }
+  ADMIN.backArmed=false;sClick();showHome();
+ };
+ app.querySelectorAll("[data-tab]").forEach(function(b){
+  b.onclick=function(){syncAdminInputs();ADMIN.flash=null;sClick();
+   showAdmin(b.getAttribute("data-tab"));};});
+ bindAdminPanel();
+}
+function bindAdminList(){
+ var box=document.getElementById("adminList");
+ if(!box)return;
+ box.innerHTML=adminListHtml();
+ box.querySelectorAll("[data-edit]").forEach(function(b){
+  b.onclick=function(){
+   var it=BANK.items.filter(function(x){
+    return x.id===b.getAttribute("data-edit");})[0];
+   if(!it)return;
+   ADMIN.editingId=it.id;ADMIN.formType=it.type;ADMIN.formSession=it.session;
+   ADMIN.flash=null;sClick();showAdmin("form");};});
+ box.querySelectorAll("[data-dup]").forEach(function(b){
+  b.onclick=function(){
+   var it=BANK.items.filter(function(x){
+    return x.id===b.getAttribute("data-dup");})[0];
+   if(!it)return;
+   var copy=deepClone(it);copy.id=newItemId();
+   BANK.items.push(copy);BANK.dirty=true;applyBank();
+   adminFlash("good","<b>Đã nhân bản.</b> Nhớ lưu lên Drive để giữ thay đổi.");
+   sClick();showAdmin("list",true);};});
+ box.querySelectorAll("[data-del]").forEach(function(b){
+  b.onclick=function(){
+   var id=b.getAttribute("data-del");
+   if(ADMIN.deleteArmed!==id){ADMIN.deleteArmed=id;sClick();
+    bindAdminList();return;}
+   ADMIN.deleteArmed=null;
+   BANK.items=BANK.items.filter(function(x){return x.id!==id;});
+   BANK.dirty=true;applyBank();
+   adminFlash("good","<b>Đã xoá câu bổ sung.</b> Nhớ lưu lên Drive để giữ thay đổi.");
+   sClick();showAdmin("list",true);};});
+}
+function setBusy(busy){
+ ADMIN.busy=busy;
+ ["loadDriveBtn","saveDriveBtn"].forEach(function(id){
+  var b=document.getElementById(id);if(b)b.disabled=busy;});
+}
+function bindAdminPanel(){
+ if(ADMIN.tab==="connect"){
+  document.getElementById("loadDriveBtn").onclick=function(){
+   if(ADMIN.busy)return;syncAdminInputs();setBusy(true);
+   adminFlash("warn","Đang tải ngân hàng từ Google Drive...");
+   var box=document.querySelector(".adminpanel .statusbox");
+   if(box){box.className="statusbox on warn";box.innerHTML=ADMIN.flash;}
+   loadBankFromDrive(ADMIN.bridgeUrl).then(function(res){
+    ADMIN.flash=null;
+    adminFlash("good","<b>Đã tải từ Drive:</b> "+res.count+" câu/bộ bổ sung"+
+     (res.skipped?" (bỏ qua "+res.skipped+" mục không hợp lệ)":"")+
+     ". Học sinh sẽ gặp các câu này trong buổi học tương ứng.");
+    sGood();showAdmin("connect",true);
+   }).catch(function(e){
+    BANK.error=e.message;
+    adminFlash("bad","<b>Chưa tải được.</b> "+esc(e.message));
+    sBad();showAdmin("connect",true);
+   }).then(function(){setBusy(false);});
+  };
+  document.getElementById("saveDriveBtn").onclick=function(){
+   if(ADMIN.busy)return;syncAdminInputs();
+   if(BANK.loaded&&BANK.items.length===0&&!ADMIN.saveArmed){
+    ADMIN.saveArmed=true;
+    adminFlash("warn","<b>Danh sách đang trống.</b> Lưu lúc này sẽ xoá toàn bộ "+
+     "ngân hàng bổ sung trên Drive. Bấm Lưu lần nữa nếu thầy chắc chắn.");
+    showAdmin("connect",true);return;
+   }
+   ADMIN.saveArmed=false;setBusy(true);
+   adminFlash("warn","Đang lưu ngân hàng lên Google Drive...");
+   var box=document.querySelector(".adminpanel .statusbox");
+   if(box){box.className="statusbox on warn";box.innerHTML=ADMIN.flash;}
+   saveBankToDrive(ADMIN.bridgeUrl,ADMIN.token).then(function(data){
+    adminFlash("good","<b>Đã lưu lên Drive:</b> "+
+     (data.count!=null?data.count:BANK.items.length)+
+     " câu/bộ bổ sung trong file "+BANK_FILE_NAME+".");
+    sGood();showAdmin("connect",true);
+   }).catch(function(e){
+    adminFlash("bad","<b>Chưa lưu được.</b> "+esc(e.message));
+    sBad();showAdmin("connect",true);
+   }).then(function(){setBusy(false);});
+  };
+ }
+ if(ADMIN.tab==="form"){
+  document.getElementById("f_type").onchange=function(){
+   ADMIN.formType=this.value;
+   ADMIN.formSession=+document.getElementById("f_session").value||1;
+   ADMIN.flash=null;showAdmin("form",true);};
+  document.getElementById("saveItemBtn").onclick=function(){
+   var res=collectFormItem();
+   if(res.error){adminFlash("bad","<b>Chưa lưu được.</b> "+esc(res.error));
+    sBad();showAdmin("form",true);return;}
+   var idx=-1;
+   BANK.items.forEach(function(x,i){if(x.id===res.item.id)idx=i;});
+   if(idx>-1)BANK.items[idx]=res.item;else BANK.items.push(res.item);
+   BANK.dirty=true;applyBank();
+   ADMIN.editingId=null;ADMIN.formType=res.item.type;
+   ADMIN.formSession=res.item.session;
+   adminFlash("good","<b>Đã "+(idx>-1?"cập nhật":"thêm")+" câu "+
+    TYPE_LABEL[res.item.type]+" buổi "+res.item.session+".</b> "+
+    "Bấm Lưu ngân hàng lên Drive ở mục Kết nối Drive để học sinh thấy bản mới.");
+   sGood();showAdmin("list");
+  };
+  var cancel=document.getElementById("cancelEditBtn");
+  if(cancel)cancel.onclick=function(){ADMIN.editingId=null;ADMIN.flash=null;
+   sClick();showAdmin("list");};
+ }
+ if(ADMIN.tab==="list"){
+  var search=document.getElementById("adminSearch");
+  search.oninput=function(){ADMIN.search=this.value;ADMIN.deleteArmed=null;
+   bindAdminList();};
+  document.getElementById("filterType").onchange=function(){
+   ADMIN.filterType=this.value;bindAdminList();};
+  document.getElementById("filterSession").onchange=function(){
+   ADMIN.filterSession=this.value;bindAdminList();};
+  bindAdminList();
+ }
+ if(ADMIN.tab==="import"){
+  document.getElementById("importSession").onchange=function(){
+   ADMIN.importSession=+this.value;};
+  document.getElementById("importMode").onchange=function(){
+   ADMIN.importMode=this.value;};
+  function doImport(text,filename){
+   try{
+    var res=parseImportText(text,filename,ADMIN.importSession);
+    if(!res.items.length)
+     throw new Error("Không nhận diện được câu hỏi nào. Kiểm tra lại định dạng theo mẫu.");
+    var merged=mergeImported(res.items,ADMIN.importMode);
+    adminFlash("good","<b>Đã nhập "+merged.added+" câu/bộ</b>"+
+     (merged.dup?" · bỏ qua "+merged.dup+" câu trùng":"")+
+     (res.skipped?" · bỏ qua "+res.skipped+" mục không hợp lệ":"")+
+     ". Nhớ lưu lên Drive để giữ thay đổi.");
+    ADMIN.paste="";sGood();showAdmin("list");
+   }catch(e){
+    adminFlash("bad","<b>Chưa nhập được.</b> "+esc(e.message));
+    sBad();showAdmin("import",true);
+   }
+  }
+  document.getElementById("importFile").onchange=function(){
+   var file=this.files&&this.files[0];if(!file)return;
+   if(/\.(docx?|pdf)$/i.test(file.name)){
+    adminFlash("bad","<b>App không tự đọc Word/PDF.</b> Thầy lưu nội dung đề "+
+     "ôn tập sang TXT, CSV hoặc JSON theo mẫu rồi nhập lại.");
+    sBad();showAdmin("import",true);return;
+   }
+   var reader=new FileReader();
+   reader.onload=function(){doImport(String(reader.result||""),file.name);};
+   reader.onerror=function(){
+    adminFlash("bad","<b>Không đọc được file.</b> Thử chọn lại file.");
+    showAdmin("import",true);};
+   reader.readAsText(file);
+  };
+  document.getElementById("importPasteBtn").onclick=function(){
+   syncAdminInputs();doImport(ADMIN.paste,"dan-noi-dung.txt");};
+  document.getElementById("exportBtn").onclick=function(){
+   downloadText(BANK_FILE_NAME,bankExportJson(),"application/json;charset=utf-8");
+   sClick();};
+  document.getElementById("sampleJsonBtn").onclick=function(){
+   downloadText("mau-ngan-hang-cau-hoi.json",SAMPLE_JSON,
+    "application/json;charset=utf-8");sClick();};
+  document.getElementById("sampleTxtBtn").onclick=function(){
+   downloadText("mau-de-trac-nghiem.txt",SAMPLE_TEXT);sClick();};
+ }
+ if(ADMIN.tab==="guide"){
+  document.getElementById("copyScriptBtn").onclick=function(){
+   var ta=document.getElementById("scriptCode");
+   function done(){adminFlash("good","<b>Đã sao chép mã cầu nối.</b> "+
+    "Dán vào dự án Apps Script và đổi ADMIN_TOKEN.");
+    showAdmin("guide",true);}
+   if(navigator.clipboard&&navigator.clipboard.writeText)
+    navigator.clipboard.writeText(APPS_SCRIPT_CODE).then(done,function(){
+     ta.focus();ta.select();});
+   else{ta.focus();ta.select();
+    try{document.execCommand("copy");done();}catch(e){}}
+   sClick();
+  };
+  document.getElementById("downloadScriptBtn").onclick=function(){
+   downloadText("cau-noi-drive.gs",APPS_SCRIPT_CODE);sClick();};
+ }
+}
+window.addEventListener("beforeunload",function(e){
+ if(BANK.dirty){e.preventDefault();e.returnValue="";}
+});
+
 if(state.theme)applyTheme(state.theme);
 renderTop();
-var bootDraft=openDraft();
-if(bootDraft)resumeDraft(bootDraft); else showHome();
+function bootApp(){
+ var bootDraft=openDraft();
+ if(bootDraft)resumeDraft(bootDraft); else showHome();
+}
+if(BANK_BRIDGE_URL){
+ app.innerHTML='<div class="loadingbox"><b>Đang tải ngân hàng câu hỏi</b>'+
+  'Lấy bản mới nhất từ Google Drive của giáo viên...</div>';
+ loadBankFromDrive(BANK_BRIDGE_URL).then(bootApp).catch(function(e){
+  BANK.error=e.message;bootApp();});
+}else bootApp();
 </script>
 </body>
 </html>
